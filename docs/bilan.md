@@ -27,7 +27,7 @@ Environ 15 500 lignes de Swift : le paquet `CarnetCore`, l’app, le widget, les
 - Dossier de revente PDF A4 multipage (Pro), informations privées exclues par défaut.
 - Sauvegarde et restauration gratuites, avec vérification complète et bascule atomique.
 - Achat unique Pro (StoreKit 2), fichier `Produits.storekit`, restauration, révocation avec choix du véhicule actif.
-- Français et anglais (753 chaînes), mode sombre, Dynamic Type, libellés VoiceOver, « Réduire les animations ».
+- Français, anglais, espagnol, italien et allemand (753 chaînes), mode sombre, Dynamic Type, libellés VoiceOver, « Réduire les animations ».
 
 **Deuxième lot**
 - Budget annuel, comparaison par poste d’une année sur l’autre, coût de possession (réel) et scénario de revente (estimation, séparé).
@@ -119,7 +119,8 @@ Corrections faites à cette occasion : champs sans libellé une fois remplis, pi
 - Un « $ » seul ne détermine pas la devise : le champ reste à choisir.
 - Le prix cible en francs pacifiques dépend de ce qu’Apple propose : XPF n’est pas une devise App Store documentée (voir le guide).
 - Le fichier de sauvegarde n’est pas chiffré (l’app prévient avant le partage).
-- Les textes anglais ont été rédigés avec l’app, pas relus par un anglophone natif.
+- Les textes anglais, espagnols, italiens et allemands ont été rédigés avec l’app, pas relus par des natifs.
+- En espagnol, italien et allemand, seule l’interface est traduite : la lecture de factures ne reconnaît que les libellés français et anglais, et la fiche App Store comme le site restent en français et en anglais.
 - Le symbole de certains types (remorque, camping-car, quad) est approché : iOS n’a pas de symbole dédié.
 
 ## Étapes qui dépendent du compte Apple ou d’un iPhone

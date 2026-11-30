@@ -3,7 +3,25 @@
   "strings": {
     "%@": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
+        "it": {
           "stringUnit": {
             "state": "translated",
             "value": "%@"
@@ -13,180 +31,504 @@
     },
     "Ajoutez un véhicule dans l’app": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Füge in der App ein Fahrzeug hinzu"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Add a vehicle in the app"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Añade un vehículo en la app"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aggiungi un veicolo nell’app"
           }
         }
       }
     },
     "Aucun rappel": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Erinnerung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No reminder"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ningún recordatorio"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessun promemoria"
           }
         }
       }
     },
     "Aucun relevé": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein Zählerstand"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No reading"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ninguna lectura"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nessuna lettura"
           }
         }
       }
     },
     "Aujourd’hui": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Today"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoy"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oggi"
           }
         }
       }
     },
     "Choisissez le véhicule affiché par le widget.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle das Fahrzeug, das das Widget anzeigt."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Choose the vehicle shown by the widget."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige el vehículo que muestra el widget."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli il veicolo mostrato dal widget."
           }
         }
       }
     },
     "Contrôle technique": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hauptuntersuchung"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Technical inspection"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspección técnica"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisione"
           }
         }
       }
     },
     "Dans %lld j": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In %lld Tg."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "In %lld d"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En %lld d"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tra %lld g"
           }
         }
       }
     },
     "Dernier relevé": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Letzter Zählerstand"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Last reading"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última lectura"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultima lettura"
           }
         }
       }
     },
     "Dépassée depuis %lld j": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seit %lld Tg. überfällig"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Overdue by %lld d"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vencido hace %lld d"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scaduta da %lld g"
           }
         }
       }
     },
     "La prochaine échéance et le dernier relevé du véhicule choisi.": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die nächste Fälligkeit und der letzte Zählerstand des gewählten Fahrzeugs."
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "The next due date and the last reading of the chosen vehicle."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "El próximo vencimiento y la última lectura del vehículo elegido."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La prossima scadenza e l’ultima lettura del veicolo scelto."
           }
         }
       }
     },
     "Mon véhicule": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mein Fahrzeug"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "My vehicle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mi vehículo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Il mio veicolo"
           }
         }
       }
     },
     "Ouvrez l’app pour actualiser": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffne die App zum Aktualisieren"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Open the app to refresh"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abre la app para actualizar"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apri l’app per aggiornare"
           }
         }
       }
     },
     "Prochaine échéance": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächste Fälligkeit"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Next due"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Próximo vencimiento"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prossima scadenza"
           }
         }
       }
     },
     "Relevé du %@": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zählerstand vom %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Reading from %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lectura del %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lettura del %@"
           }
         }
       }
     },
     "Sans compteur": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ohne Zähler"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "No meter"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sin contador"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senza contatore"
           }
         }
       }
     },
     "Seuil dépassé : %@": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schwelle überschritten: %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Threshold exceeded: %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umbral superado: %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Soglia superata: %@"
           }
         }
       }
     },
     "Véhicule": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fahrzeug"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "Vehicle"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehículo"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veicolo"
           }
         }
       }
     },
     "À %@": {
       "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bei %@"
+          }
+        },
         "en": {
           "stringUnit": {
             "state": "translated",
             "value": "At %@"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A %@"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A %@"
           }
         }
       }

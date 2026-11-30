@@ -31,6 +31,9 @@
 	<array>
 		<string>fr</string>
 		<string>en</string>
+		<string>es</string>
+		<string>it</string>
+		<string>de</string>
 	</array>
 	<key>CFBundleName</key>
 	<string>$(PRODUCT_NAME)</string>

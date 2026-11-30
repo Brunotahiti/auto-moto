@@ -1,8 +1,8 @@
 #!/bin/bash
-# Met à jour les catalogues de chaînes à partir du code compilé, puis applique les traductions anglaises.
+# Met à jour les catalogues de chaînes à partir du code compilé, puis applique les traductions (en, es, it, de).
 #   1. compile l'app (les chaînes sont extraites par le compilateur) ;
 #   2. synchronise Localizable.xcstrings (app et widget) ;
-#   3. applique tools/traductions/en.json et liste ce qui manque.
+#   3. applique tools/traductions/<langue>.json et liste ce qui manque.
 cd "$(dirname "$0")/.." || exit 1
 tools/build.sh > /dev/null
 BASE=build/DerivedData/Build/Intermediates.noindex/Garago.build/Debug-iphonesimulator

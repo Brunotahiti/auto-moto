@@ -31,7 +31,7 @@ Après avoir ajouté, renommé ou supprimé un fichier, relance `xcodegen genera
 | `tools/run.sh nom -ecran garage` | Lance l’app sur le carnet de démonstration fictif et prend une capture dans `build/captures/`. |
 | `tools/captures.sh` | Produit les cinq captures brutes en français et en anglais (`docs/app-store/captures-brutes/`). |
 | `swift tools/visuels-app-store.swift` | Compose les visuels à déposer sur l’App Store (`docs/app-store/captures/`) et la bannière. |
-| `tools/l10n.sh` | Met à jour les catalogues de chaînes et applique les traductions anglaises (`tools/traductions/en.json`). Échoue s’il manque une traduction. |
+| `tools/l10n.sh` | Met à jour les catalogues de chaînes et applique les traductions (`tools/traductions/{en,es,it,de}.json`). Échoue s’il manque une traduction. |
 | `swift tools/make_icon.swift <fichier.png>` | Redessine l’icône. |
 
 Variables utiles : `SIMULATEUR="iPhone 18 Pro Max"`, `LANGUE=en REGION=en_US`.

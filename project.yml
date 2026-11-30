@@ -37,7 +37,7 @@ targets:
         CFBundleDisplayName: Garago
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        CFBundleLocalizations: [fr, en]
+        CFBundleLocalizations: [fr, en, es, it, de]
         CFBundleDevelopmentRegion: fr
         UILaunchScreen:
           UIColorName: LaunchBackground
@@ -88,7 +88,7 @@ targets:
         CFBundleDisplayName: Garago
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
-        CFBundleLocalizations: [fr, en]
+        CFBundleLocalizations: [fr, en, es, it, de]
         CFBundleDevelopmentRegion: fr
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension

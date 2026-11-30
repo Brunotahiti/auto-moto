@@ -22,7 +22,8 @@ Tout est local : pas de compte, pas de serveur, pas de SDK tiers, aucune requêt
 - Ne jamais journaliser factures, documents, VIN ou immatriculations.
 - Ne jamais faire perdre de données : schéma SwiftData versionné (`CarnetSchemaV1`), migrations additives via `CarnetMigrationPlan`,
   format de sauvegarde versionné (tout nouveau champ est optionnel), restauration préparée à part puis bascule atomique.
-- Textes : clés en français dans le code, anglais dans `tools/traductions/en.json` ; `tools/l10n.sh` échoue s’il manque une traduction.
+- Textes : clés en français dans le code, traductions dans `tools/traductions/{en,es,it,de}.json` (pluriels dans `pluriels.json`) ; `tools/l10n.sh` échoue s’il manque une traduction dans une des quatre langues. Les catalogues `InfoPlist.xcstrings` et `AppShortcuts.xcstrings` se traduisent à la main.
+- Espagnol, italien et allemand (tutoiement) ajoutés le 30/11/2026, non relus par des natifs. La lecture de factures ne reconnaît que les libellés français et anglais ; le site et la fiche App Store n’existent qu’en français et en anglais.
 - Pro : `ProFeature` et `AccessPolicy` (cœur). Sans Pro, un seul véhicule modifiable ; les autres restent consultables et sauvegardables.
 
 ## Visuels

@@ -569,8 +569,11 @@
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
+				de,
 				en,
+				es,
 				fr,
+				it,
 			);
 			mainGroup = 4B433D02C6A22A96E7F13450;
 			minimizedProjectReferenceProxies = 1;
