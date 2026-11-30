@@ -1,0 +1,1079 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		054F54A7C5778DF5504F5CB4 /* Attachments.swift in Sources */ = {isa = PBXBuildFile; fileRef = C57EF2D2413E6F4E26FFF383 /* Attachments.swift */; };
+		0C62D028EDE67F3F8248E84A /* CarnetCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7243A689AF95870B7A22F298 /* CarnetCore */; };
+		14084BE7429065994EFDA742 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 388372AAC291BDAE8CE3ED4A /* Theme.swift */; };
+		1516083A1CC513E24BC7E37A /* OCRService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E519D7BDE9B6FA4754CEC7DD /* OCRService.swift */; };
+		16E4798A13F3EB1C274F2EF9 /* NextDueWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 72ED521ACAE0DE30F82D9B7E /* NextDueWidget.swift */; };
+		1A5091387E22AD7DCB33EB52 /* Labels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E16FFEFD967DE47B3BB3B61 /* Labels.swift */; };
+		1B84F9DF37CFA96B9FDA2AE9 /* BudgetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 375CD3E419F1C081DD241CD5 /* BudgetView.swift */; };
+		204BE92754CBF0B28CD1F61B /* InspectionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 91864CE94C6608DAE6B637DD /* InspectionsView.swift */; };
+		24E77B286F7A1CF9F3B50F5C /* GaragoWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = EEE864301144B933D7E586C7 /* GaragoWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		26DF155486F4496E7196B139 /* PDFComposer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4931D15111891A3F0AE8A78D /* PDFComposer.swift */; };
+		31D39C17C043DFE8225E7BCB /* StoreLocation.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD678D5EF8DA6D139ACAAF99 /* StoreLocation.swift */; };
+		3418CDF18892B6EC9E5E3B6E /* InspectionLabels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E12FC56992A69B7D063248D /* InspectionLabels.swift */; };
+		35E11E1FCF01F0E4BEB3FBD7 /* Produits.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 33698B8F8E24DE9DC38095E7 /* Produits.storekit */; };
+		35F54945DC4DBDF63D9C1FD2 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 631D29C212CCD7EDF9105EE6 /* RootView.swift */; };
+		367F6EAD72A2C4DEBBF3A04B /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAD7714EC9FE4BDC77B9418 /* DemoData.swift */; };
+		372E26A409C0D93330F0A17D /* DocumentsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B8C56C8CA664159DA95B13F /* DocumentsView.swift */; };
+		3C1898A1DA72E7E42CF11B46 /* ScanFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE40560D17D3396CE9EC4E57 /* ScanFlowView.swift */; };
+		3DEA49292D9B0AA3680BE7D5 /* BackupRestoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BC70AAA64CA2DDF55845CC6 /* BackupRestoreTests.swift */; };
+		3FAF31522486CB5180F73260 /* ResaleDossier.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE12B3956C094B608F775D72 /* ResaleDossier.swift */; };
+		44BBAABAC18793A4E394A3B8 /* ServiceEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70AC1BC2A8056E81EA7C2F31 /* ServiceEditor.swift */; };
+		46796E26F953642AEE073D38 /* StringIdentifiable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775727DF3AF6CD87DB176122 /* StringIdentifiable.swift */; };
+		495F992559CB4375C874B172 /* BackupService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23F9BA13333908765E166E6A /* BackupService.swift */; };
+		4E6FC1EEEC7AA913B5BC50A7 /* VehicleDashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = E93E03282D008EEA9E56FB75 /* VehicleDashboard.swift */; };
+		53647D778EA71DA9999A8337 /* ExpensesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EFF70E906F4C545CC1A9C12 /* ExpensesView.swift */; };
+		53A7B7A5640709AA9799D7D0 /* AppLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6672D9220E90D255374740CE /* AppLinks.swift */; };
+		588BE42D8CE474BC57015101 /* Produits.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 33698B8F8E24DE9DC38095E7 /* Produits.storekit */; };
+		5AE2A3DB3F1083DB2465002A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = CA6FB1B1DB7E483B6EADEBDB /* Localizable.xcstrings */; };
+		60D2099EA7E4A76B0B9D8B4B /* ProStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 30D880FDF18ECC4D4B881E29 /* ProStore.swift */; };
+		68F6FF57746E486B861A5058 /* CarnetCore in Frameworks */ = {isa = PBXBuildFile; productRef = BFCB9365DE3951BE88451C63 /* CarnetCore */; };
+		695815BC0A8286CD153E6716 /* ExpenseAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = B148C906AC6A2C3ACEF9BC6E /* ExpenseAnalysis.swift */; };
+		696D33430C35C27169C69A4D /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA876F03696C2277C00EA275 /* PaywallView.swift */; };
+		6B4DB4923AAC0C18E7DBD35A /* AppEnvironment.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0F6CCDB199106778FD86F69D /* AppEnvironment.swift */; };
+		6DDBE885A63BE85D2CF37262 /* AttachmentStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 252A1ABD126380428E31B3FF /* AttachmentStore.swift */; };
+		7541B0DB6327E372AAD84A63 /* WidgetSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A1D039E59D1056B6FFF701 /* WidgetSync.swift */; };
+		7801FB16E61D65F2ADC0E5A3 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 63684CF48E5D5F855442245B /* Localizable.xcstrings */; };
+		86ABE1F35AD8021EA306DC9B /* Intro.mp4 in Resources */ = {isa = PBXBuildFile; fileRef = 7E14E4C77885ABBA085BD5F6 /* Intro.mp4 */; };
+		8F1422E60064525B82A3D688 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = A07099DBFDC908F59872279C /* AppSettings.swift */; };
+		8FE26387047013C8E94DB8CB /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9947643C0E67B81659876A37 /* Components.swift */; };
+		94A161D9733B64979EF9456B /* TestSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB15FA9CAC257ED9AF72FC8 /* TestSupport.swift */; };
+		9C260F59A057D3D1EE29C8E6 /* GarageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85C46F672517E68F100D8272 /* GarageView.swift */; };
+		9F2ABBB9AEBC143B68E49E68 /* LogbookTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7271A6CDE6516818C984C85E /* LogbookTests.swift */; };
+		A118869AA67A815993FF5625 /* ReminderEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9D0989ABE08F36E8861DB9E /* ReminderEditor.swift */; };
+		A59540986008A0090D481BDD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B656B07415D75BB5DC41F094 /* Assets.xcassets */; };
+		A5DA67E290CC7B1416664801 /* ResaleDossierView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A24D3C8C72D4D4DBA4AE022 /* ResaleDossierView.swift */; };
+		A5F3444BF4791AE3E340D7E0 /* GaragoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F69007D9C0C393A45E316BE /* GaragoApp.swift */; };
+		A763FA5309B5E7D57CC884DB /* CSVExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069C1F52D5B6665BF8FD863B /* CSVExport.swift */; };
+		A9AC8E47E7E47AE4A905E8CE /* IntroVideo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85DFFBBBFD3ECFCDC62DA45B /* IntroVideo.swift */; };
+		AF08B20EFE1F4CA873049399 /* Logbook.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43BFF6DE9AEE4435913865A0 /* Logbook.swift */; };
+		AF54899F539B85E8C58CA255 /* MaintenanceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 728F35E6F1069CA445DE87A1 /* MaintenanceView.swift */; };
+		AF682162B916869E00404A87 /* ParcoursPrincipalUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75D8B58AF2E37BDBFE2BB7F9 /* ParcoursPrincipalUITests.swift */; };
+		B3BD623023425263B4AB68AD /* Formatters.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0F4961395EDB5692612A7C1 /* Formatters.swift */; };
+		BBBC00A77E2F8D599C2506F3 /* LogbookTransfer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F401DCE9159CB795F51B8A9 /* LogbookTransfer.swift */; };
+		BF4BCA355D959F93DBFAA0D5 /* ReadingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 224E81ADFF3D29919C0C81C5 /* ReadingsView.swift */; };
+		BFA7AD644EBBC8F9A784B5F1 /* SchedulerAndStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57B2CF78804BF7B4401280BD /* SchedulerAndStoreTests.swift */; };
+		C274C5008970715C62527DBD /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 84E6D4C58E7FC8FB239D62D1 /* PrivacyInfo.xcprivacy */; };
+		CBC4C4CF8C9A039C9860FF7B /* CarnetCore in Frameworks */ = {isa = PBXBuildFile; productRef = 03A9A355D97C2145D7020375 /* CarnetCore */; };
+		D08D611DF43D5D73EE825044 /* QuickAddIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD32E6039652F1DC9F05368 /* QuickAddIntents.swift */; };
+		DCA735F846A446E371ADF051 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 47F546C4C03035C5B63DA5BE /* InfoPlist.xcstrings */; };
+		DD2688EA12DDC45E6B895FE7 /* ExpenseEditors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FAF9F5F924545965F2F8C02 /* ExpenseEditors.swift */; };
+		DD4A2C7DA5A1DB41733C3AAA /* Schema.swift in Sources */ = {isa = PBXBuildFile; fileRef = C34782CB34CB90E3BEFC9517 /* Schema.swift */; };
+		DF4E45633BF46B6232B5101F /* LaunchConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFC5184E32990E2C734878F6 /* LaunchConfiguration.swift */; };
+		E87614F1AA033B70F8BCA511 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = FF5A30E6B814732B94B0D50C /* InfoPlist.xcstrings */; };
+		F1C63BB78C83AB9508F6336D /* VehicleEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = BD2B215E1543B9A942719A2B /* VehicleEditor.swift */; };
+		F21A2CFFDB7ACF1B89BD0550 /* OCRAndDossierTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F3D9165F5DA2F3600561CBC /* OCRAndDossierTests.swift */; };
+		F4816A2508A73FACACBFA102 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B5197F6EE16109F1DE17D020 /* SettingsView.swift */; };
+		F5E5DA4FDDEFAF57DEE16089 /* SecondLotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E9CA2455595377D0285A542 /* SecondLotTests.swift */; };
+		F64F6DD5A08EF1E579B31784 /* ReminderScheduler.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6D95975D7AFF703FEEF708F /* ReminderScheduler.swift */; };
+		FF34A37AD61DD580D9E066DA /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = B83C5A78E778D6A5BB9E5369 /* AppShortcuts.xcstrings */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		E109FECDE08A34D0F3A8658A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 601185362A20C7C0E5610027 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 195299FFF809000C35AE60BD;
+			remoteInfo = Garago;
+		};
+		EB079E34E40D7047B9F2DC35 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 601185362A20C7C0E5610027 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6B60C9FE6495E1249A688CAC;
+			remoteInfo = GaragoWidgets;
+		};
+		EE85233CA140F842C6B70CE9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 601185362A20C7C0E5610027 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 195299FFF809000C35AE60BD;
+			remoteInfo = Garago;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		3E55D3E63164B564B8D6E8A1 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				24E77B286F7A1CF9F3B50F5C /* GaragoWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		069C1F52D5B6665BF8FD863B /* CSVExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExport.swift; sourceTree = "<group>"; };
+		0AAD7714EC9FE4BDC77B9418 /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		0DEB43448A91868C58CED74B /* CarnetCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = CarnetCore; path = CarnetCore; sourceTree = SOURCE_ROOT; };
+		0F6CCDB199106778FD86F69D /* AppEnvironment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppEnvironment.swift; sourceTree = "<group>"; };
+		1B8C56C8CA664159DA95B13F /* DocumentsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentsView.swift; sourceTree = "<group>"; };
+		224E81ADFF3D29919C0C81C5 /* ReadingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReadingsView.swift; sourceTree = "<group>"; };
+		23F9BA13333908765E166E6A /* BackupService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupService.swift; sourceTree = "<group>"; };
+		252A1ABD126380428E31B3FF /* AttachmentStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AttachmentStore.swift; sourceTree = "<group>"; };
+		2F69007D9C0C393A45E316BE /* GaragoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GaragoApp.swift; sourceTree = "<group>"; };
+		2FD29EA942E73BB22442E7E7 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		2FD32E6039652F1DC9F05368 /* QuickAddIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickAddIntents.swift; sourceTree = "<group>"; };
+		30D880FDF18ECC4D4B881E29 /* ProStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProStore.swift; sourceTree = "<group>"; };
+		33698B8F8E24DE9DC38095E7 /* Produits.storekit */ = {isa = PBXFileReference; path = Produits.storekit; sourceTree = "<group>"; };
+		33992316011E33D120B15069 /* Garago.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Garago.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		36A1D039E59D1056B6FFF701 /* WidgetSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetSync.swift; sourceTree = "<group>"; };
+		375CD3E419F1C081DD241CD5 /* BudgetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BudgetView.swift; sourceTree = "<group>"; };
+		388372AAC291BDAE8CE3ED4A /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		3B41971CA7995ECBEEDF0E33 /* Widgets.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Widgets.entitlements; sourceTree = "<group>"; };
+		3E12FC56992A69B7D063248D /* InspectionLabels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectionLabels.swift; sourceTree = "<group>"; };
+		43BFF6DE9AEE4435913865A0 /* Logbook.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Logbook.swift; sourceTree = "<group>"; };
+		47F546C4C03035C5B63DA5BE /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		4931D15111891A3F0AE8A78D /* PDFComposer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFComposer.swift; sourceTree = "<group>"; };
+		4E16FFEFD967DE47B3BB3B61 /* Labels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Labels.swift; sourceTree = "<group>"; };
+		4EFF70E906F4C545CC1A9C12 /* ExpensesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpensesView.swift; sourceTree = "<group>"; };
+		57B2CF78804BF7B4401280BD /* SchedulerAndStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SchedulerAndStoreTests.swift; sourceTree = "<group>"; };
+		631D29C212CCD7EDF9105EE6 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		6336BD4C2D9BD6D00134E9D1 /* Garago.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Garago.entitlements; sourceTree = "<group>"; };
+		63684CF48E5D5F855442245B /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		6672D9220E90D255374740CE /* AppLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLinks.swift; sourceTree = "<group>"; };
+		6E9CA2455595377D0285A542 /* SecondLotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecondLotTests.swift; sourceTree = "<group>"; };
+		6EB15FA9CAC257ED9AF72FC8 /* TestSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestSupport.swift; sourceTree = "<group>"; };
+		70AC1BC2A8056E81EA7C2F31 /* ServiceEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServiceEditor.swift; sourceTree = "<group>"; };
+		7271A6CDE6516818C984C85E /* LogbookTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogbookTests.swift; sourceTree = "<group>"; };
+		728F35E6F1069CA445DE87A1 /* MaintenanceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MaintenanceView.swift; sourceTree = "<group>"; };
+		72ED521ACAE0DE30F82D9B7E /* NextDueWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NextDueWidget.swift; sourceTree = "<group>"; };
+		75D8B58AF2E37BDBFE2BB7F9 /* ParcoursPrincipalUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParcoursPrincipalUITests.swift; sourceTree = "<group>"; };
+		775727DF3AF6CD87DB176122 /* StringIdentifiable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StringIdentifiable.swift; sourceTree = "<group>"; };
+		7A24D3C8C72D4D4DBA4AE022 /* ResaleDossierView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResaleDossierView.swift; sourceTree = "<group>"; };
+		7E14E4C77885ABBA085BD5F6 /* Intro.mp4 */ = {isa = PBXFileReference; path = Intro.mp4; sourceTree = "<group>"; };
+		7FAF9F5F924545965F2F8C02 /* ExpenseEditors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseEditors.swift; sourceTree = "<group>"; };
+		841A6E5109B247687EB65E79 /* GaragoUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GaragoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		84E6D4C58E7FC8FB239D62D1 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		85C46F672517E68F100D8272 /* GarageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GarageView.swift; sourceTree = "<group>"; };
+		85DFFBBBFD3ECFCDC62DA45B /* IntroVideo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntroVideo.swift; sourceTree = "<group>"; };
+		8DE36AD99E043CB862286BD4 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		8F3D9165F5DA2F3600561CBC /* OCRAndDossierTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRAndDossierTests.swift; sourceTree = "<group>"; };
+		8FB21BD7184AB7B8CD863EE7 /* GaragoTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = GaragoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		91864CE94C6608DAE6B637DD /* InspectionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InspectionsView.swift; sourceTree = "<group>"; };
+		9947643C0E67B81659876A37 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		9BC70AAA64CA2DDF55845CC6 /* BackupRestoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupRestoreTests.swift; sourceTree = "<group>"; };
+		9F401DCE9159CB795F51B8A9 /* LogbookTransfer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogbookTransfer.swift; sourceTree = "<group>"; };
+		A07099DBFDC908F59872279C /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		AD678D5EF8DA6D139ACAAF99 /* StoreLocation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StoreLocation.swift; sourceTree = "<group>"; };
+		AE12B3956C094B608F775D72 /* ResaleDossier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResaleDossier.swift; sourceTree = "<group>"; };
+		B148C906AC6A2C3ACEF9BC6E /* ExpenseAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseAnalysis.swift; sourceTree = "<group>"; };
+		B5197F6EE16109F1DE17D020 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B656B07415D75BB5DC41F094 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B83C5A78E778D6A5BB9E5369 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		B9D0989ABE08F36E8861DB9E /* ReminderEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderEditor.swift; sourceTree = "<group>"; };
+		BD2B215E1543B9A942719A2B /* VehicleEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleEditor.swift; sourceTree = "<group>"; };
+		C34782CB34CB90E3BEFC9517 /* Schema.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Schema.swift; sourceTree = "<group>"; };
+		C57EF2D2413E6F4E26FFF383 /* Attachments.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Attachments.swift; sourceTree = "<group>"; };
+		CA6FB1B1DB7E483B6EADEBDB /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		D6D95975D7AFF703FEEF708F /* ReminderScheduler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderScheduler.swift; sourceTree = "<group>"; };
+		E0F4961395EDB5692612A7C1 /* Formatters.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatters.swift; sourceTree = "<group>"; };
+		E519D7BDE9B6FA4754CEC7DD /* OCRService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OCRService.swift; sourceTree = "<group>"; };
+		E93E03282D008EEA9E56FB75 /* VehicleDashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VehicleDashboard.swift; sourceTree = "<group>"; };
+		EEE864301144B933D7E586C7 /* GaragoWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GaragoWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		EFC5184E32990E2C734878F6 /* LaunchConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchConfiguration.swift; sourceTree = "<group>"; };
+		FA876F03696C2277C00EA275 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		FE40560D17D3396CE9EC4E57 /* ScanFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFlowView.swift; sourceTree = "<group>"; };
+		FF5A30E6B814732B94B0D50C /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4E345D34D17388AA44364C30 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C62D028EDE67F3F8248E84A /* CarnetCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD6C352A3B653C25F32042E6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CBC4C4CF8C9A039C9860FF7B /* CarnetCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBDF151905A1A6C3C8A2077B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68F6FF57746E486B861A5058 /* CarnetCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		04589742F3D84E303085B068 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				C34782CB34CB90E3BEFC9517 /* Schema.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		0BC7E5577AB95413CDD3AF8C /* GaragoUITests */ = {
+			isa = PBXGroup;
+			children = (
+				75D8B58AF2E37BDBFE2BB7F9 /* ParcoursPrincipalUITests.swift */,
+			);
+			path = GaragoUITests;
+			sourceTree = "<group>";
+		};
+		1F5DC3143D77D4B3A449689A /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				0DEB43448A91868C58CED74B /* CarnetCore */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		228BE1A123D3A6FFCA570542 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				0F6CCDB199106778FD86F69D /* AppEnvironment.swift */,
+				A07099DBFDC908F59872279C /* AppSettings.swift */,
+				252A1ABD126380428E31B3FF /* AttachmentStore.swift */,
+				23F9BA13333908765E166E6A /* BackupService.swift */,
+				069C1F52D5B6665BF8FD863B /* CSVExport.swift */,
+				43BFF6DE9AEE4435913865A0 /* Logbook.swift */,
+				9F401DCE9159CB795F51B8A9 /* LogbookTransfer.swift */,
+				E519D7BDE9B6FA4754CEC7DD /* OCRService.swift */,
+				4931D15111891A3F0AE8A78D /* PDFComposer.swift */,
+				30D880FDF18ECC4D4B881E29 /* ProStore.swift */,
+				D6D95975D7AFF703FEEF708F /* ReminderScheduler.swift */,
+				AE12B3956C094B608F775D72 /* ResaleDossier.swift */,
+				AD678D5EF8DA6D139ACAAF99 /* StoreLocation.swift */,
+				36A1D039E59D1056B6FFF701 /* WidgetSync.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		23C56EE223F06001528C29EA /* GaragoWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				2FD29EA942E73BB22442E7E7 /* Info.plist */,
+				FF5A30E6B814732B94B0D50C /* InfoPlist.xcstrings */,
+				CA6FB1B1DB7E483B6EADEBDB /* Localizable.xcstrings */,
+				72ED521ACAE0DE30F82D9B7E /* NextDueWidget.swift */,
+				3B41971CA7995ECBEEDF0E33 /* Widgets.entitlements */,
+			);
+			path = GaragoWidgets;
+			sourceTree = "<group>";
+		};
+		253059A7B5E5E0D5DD42810F /* Garage */ = {
+			isa = PBXGroup;
+			children = (
+				1B8C56C8CA664159DA95B13F /* DocumentsView.swift */,
+				85C46F672517E68F100D8272 /* GarageView.swift */,
+				224E81ADFF3D29919C0C81C5 /* ReadingsView.swift */,
+				7A24D3C8C72D4D4DBA4AE022 /* ResaleDossierView.swift */,
+				E93E03282D008EEA9E56FB75 /* VehicleDashboard.swift */,
+				BD2B215E1543B9A942719A2B /* VehicleEditor.swift */,
+			);
+			path = Garage;
+			sourceTree = "<group>";
+		};
+		33BF188DBFB27750F18BF0D6 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				E0F4961395EDB5692612A7C1 /* Formatters.swift */,
+				4E16FFEFD967DE47B3BB3B61 /* Labels.swift */,
+				388372AAC291BDAE8CE3ED4A /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		4B433D02C6A22A96E7F13450 = {
+			isa = PBXGroup;
+			children = (
+				98179EBDEC62068198287FB3 /* Garago */,
+				DDD5316692B091738AB9297E /* GaragoTests */,
+				0BC7E5577AB95413CDD3AF8C /* GaragoUITests */,
+				23C56EE223F06001528C29EA /* GaragoWidgets */,
+				1F5DC3143D77D4B3A449689A /* Packages */,
+				5CA1B4484038EC54D2BEDC6F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		51199833CC10AA759F3B9BBC /* Maintenance */ = {
+			isa = PBXGroup;
+			children = (
+				728F35E6F1069CA445DE87A1 /* MaintenanceView.swift */,
+				B9D0989ABE08F36E8861DB9E /* ReminderEditor.swift */,
+				70AC1BC2A8056E81EA7C2F31 /* ServiceEditor.swift */,
+			);
+			path = Maintenance;
+			sourceTree = "<group>";
+		};
+		56C3841FD4F6038A4CD87369 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				6672D9220E90D255374740CE /* AppLinks.swift */,
+				0AAD7714EC9FE4BDC77B9418 /* DemoData.swift */,
+				2F69007D9C0C393A45E316BE /* GaragoApp.swift */,
+				EFC5184E32990E2C734878F6 /* LaunchConfiguration.swift */,
+				631D29C212CCD7EDF9105EE6 /* RootView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		5CA1B4484038EC54D2BEDC6F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				33992316011E33D120B15069 /* Garago.app */,
+				8FB21BD7184AB7B8CD863EE7 /* GaragoTests.xctest */,
+				841A6E5109B247687EB65E79 /* GaragoUITests.xctest */,
+				EEE864301144B933D7E586C7 /* GaragoWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		66E2A13FF8D3CC5F2C41B8A4 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				FA876F03696C2277C00EA275 /* PaywallView.swift */,
+				B5197F6EE16109F1DE17D020 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		685BC691CCF24EAC596F0866 /* Inspection */ = {
+			isa = PBXGroup;
+			children = (
+				3E12FC56992A69B7D063248D /* InspectionLabels.swift */,
+				91864CE94C6608DAE6B637DD /* InspectionsView.swift */,
+			);
+			path = Inspection;
+			sourceTree = "<group>";
+		};
+		695492327C50F6617EF8B3B0 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C57EF2D2413E6F4E26FFF383 /* Attachments.swift */,
+				9947643C0E67B81659876A37 /* Components.swift */,
+				85DFFBBBFD3ECFCDC62DA45B /* IntroVideo.swift */,
+				775727DF3AF6CD87DB176122 /* StringIdentifiable.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		74B73426A65CB399A94AF0C9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BEFBD32A14F23ACC9CF40C03 /* Expenses */,
+				253059A7B5E5E0D5DD42810F /* Garage */,
+				685BC691CCF24EAC596F0866 /* Inspection */,
+				51199833CC10AA759F3B9BBC /* Maintenance */,
+				B3A3E46B5D5B089AD316DEB5 /* Scan */,
+				66E2A13FF8D3CC5F2C41B8A4 /* Settings */,
+				695492327C50F6617EF8B3B0 /* Shared */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		801AB643CF9D3820E0A70B60 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				B83C5A78E778D6A5BB9E5369 /* AppShortcuts.xcstrings */,
+				B656B07415D75BB5DC41F094 /* Assets.xcassets */,
+				6336BD4C2D9BD6D00134E9D1 /* Garago.entitlements */,
+				8DE36AD99E043CB862286BD4 /* Info.plist */,
+				47F546C4C03035C5B63DA5BE /* InfoPlist.xcstrings */,
+				7E14E4C77885ABBA085BD5F6 /* Intro.mp4 */,
+				63684CF48E5D5F855442245B /* Localizable.xcstrings */,
+				84E6D4C58E7FC8FB239D62D1 /* PrivacyInfo.xcprivacy */,
+				33698B8F8E24DE9DC38095E7 /* Produits.storekit */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		98179EBDEC62068198287FB3 /* Garago */ = {
+			isa = PBXGroup;
+			children = (
+				56C3841FD4F6038A4CD87369 /* App */,
+				DBD5FE7F21F6E96F7F70D93F /* Intents */,
+				04589742F3D84E303085B068 /* Models */,
+				801AB643CF9D3820E0A70B60 /* Resources */,
+				228BE1A123D3A6FFCA570542 /* Services */,
+				33BF188DBFB27750F18BF0D6 /* Theme */,
+				74B73426A65CB399A94AF0C9 /* Views */,
+			);
+			path = Garago;
+			sourceTree = "<group>";
+		};
+		B3A3E46B5D5B089AD316DEB5 /* Scan */ = {
+			isa = PBXGroup;
+			children = (
+				FE40560D17D3396CE9EC4E57 /* ScanFlowView.swift */,
+			);
+			path = Scan;
+			sourceTree = "<group>";
+		};
+		BEFBD32A14F23ACC9CF40C03 /* Expenses */ = {
+			isa = PBXGroup;
+			children = (
+				375CD3E419F1C081DD241CD5 /* BudgetView.swift */,
+				B148C906AC6A2C3ACEF9BC6E /* ExpenseAnalysis.swift */,
+				7FAF9F5F924545965F2F8C02 /* ExpenseEditors.swift */,
+				4EFF70E906F4C545CC1A9C12 /* ExpensesView.swift */,
+			);
+			path = Expenses;
+			sourceTree = "<group>";
+		};
+		DBD5FE7F21F6E96F7F70D93F /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				2FD32E6039652F1DC9F05368 /* QuickAddIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		DDD5316692B091738AB9297E /* GaragoTests */ = {
+			isa = PBXGroup;
+			children = (
+				9BC70AAA64CA2DDF55845CC6 /* BackupRestoreTests.swift */,
+				7271A6CDE6516818C984C85E /* LogbookTests.swift */,
+				8F3D9165F5DA2F3600561CBC /* OCRAndDossierTests.swift */,
+				57B2CF78804BF7B4401280BD /* SchedulerAndStoreTests.swift */,
+				6E9CA2455595377D0285A542 /* SecondLotTests.swift */,
+				6EB15FA9CAC257ED9AF72FC8 /* TestSupport.swift */,
+			);
+			path = GaragoTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		195299FFF809000C35AE60BD /* Garago */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4333EE6742F12DEC0CD42FAD /* Build configuration list for PBXNativeTarget "Garago" */;
+			buildPhases = (
+				794386278E986848AEF957A2 /* Sources */,
+				8371D371E404F23A4419BB39 /* Resources */,
+				4E345D34D17388AA44364C30 /* Frameworks */,
+				3E55D3E63164B564B8D6E8A1 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				12C560682DB005363DA0B781 /* PBXTargetDependency */,
+			);
+			name = Garago;
+			packageProductDependencies = (
+				7243A689AF95870B7A22F298 /* CarnetCore */,
+			);
+			productName = Garago;
+			productReference = 33992316011E33D120B15069 /* Garago.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6B60C9FE6495E1249A688CAC /* GaragoWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4023949434B48853D02FCBF3 /* Build configuration list for PBXNativeTarget "GaragoWidgets" */;
+			buildPhases = (
+				36C0FA821C86FAAE2F109037 /* Sources */,
+				C79E873981772F0AEA987834 /* Resources */,
+				FBDF151905A1A6C3C8A2077B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GaragoWidgets;
+			packageProductDependencies = (
+				BFCB9365DE3951BE88451C63 /* CarnetCore */,
+			);
+			productName = GaragoWidgets;
+			productReference = EEE864301144B933D7E586C7 /* GaragoWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		D2869F4817B4F3941EF8CED8 /* GaragoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 66FF92CE05A12A33954BECCF /* Build configuration list for PBXNativeTarget "GaragoTests" */;
+			buildPhases = (
+				FAEA6BC45E49B642E9D11F18 /* Sources */,
+				1DF2F335F1E07C6398063AE9 /* Resources */,
+				CD6C352A3B653C25F32042E6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B2BB75737D72651097E1D0E8 /* PBXTargetDependency */,
+			);
+			name = GaragoTests;
+			packageProductDependencies = (
+				03A9A355D97C2145D7020375 /* CarnetCore */,
+			);
+			productName = GaragoTests;
+			productReference = 8FB21BD7184AB7B8CD863EE7 /* GaragoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E189F2F0150B1BBFD177B054 /* GaragoUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2FD3125C8393F1BB07AE5D6E /* Build configuration list for PBXNativeTarget "GaragoUITests" */;
+			buildPhases = (
+				CFD6C0CD105485366D57E44A /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				16133C12AF27797E390B8EC0 /* PBXTargetDependency */,
+			);
+			name = GaragoUITests;
+			packageProductDependencies = (
+			);
+			productName = GaragoUITests;
+			productReference = 841A6E5109B247687EB65E79 /* GaragoUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		601185362A20C7C0E5610027 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					195299FFF809000C35AE60BD = {
+						DevelopmentTeam = 95B46VW3ZB;
+					};
+					6B60C9FE6495E1249A688CAC = {
+						DevelopmentTeam = 95B46VW3ZB;
+					};
+					D2869F4817B4F3941EF8CED8 = {
+						DevelopmentTeam = 95B46VW3ZB;
+					};
+					E189F2F0150B1BBFD177B054 = {
+						DevelopmentTeam = 95B46VW3ZB;
+						TestTargetID = 195299FFF809000C35AE60BD;
+					};
+				};
+			};
+			buildConfigurationList = FF3AFE9B4846770349C3D8A5 /* Build configuration list for PBXProject "Garago" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+				fr,
+			);
+			mainGroup = 4B433D02C6A22A96E7F13450;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A2F6DE5692BCCF6E58C86AD4 /* XCLocalSwiftPackageReference "CarnetCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 5CA1B4484038EC54D2BEDC6F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				195299FFF809000C35AE60BD /* Garago */,
+				6B60C9FE6495E1249A688CAC /* GaragoWidgets */,
+				D2869F4817B4F3941EF8CED8 /* GaragoTests */,
+				E189F2F0150B1BBFD177B054 /* GaragoUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1DF2F335F1E07C6398063AE9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				588BE42D8CE474BC57015101 /* Produits.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8371D371E404F23A4419BB39 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF34A37AD61DD580D9E066DA /* AppShortcuts.xcstrings in Resources */,
+				A59540986008A0090D481BDD /* Assets.xcassets in Resources */,
+				DCA735F846A446E371ADF051 /* InfoPlist.xcstrings in Resources */,
+				86ABE1F35AD8021EA306DC9B /* Intro.mp4 in Resources */,
+				7801FB16E61D65F2ADC0E5A3 /* Localizable.xcstrings in Resources */,
+				C274C5008970715C62527DBD /* PrivacyInfo.xcprivacy in Resources */,
+				35E11E1FCF01F0E4BEB3FBD7 /* Produits.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79E873981772F0AEA987834 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E87614F1AA033B70F8BCA511 /* InfoPlist.xcstrings in Resources */,
+				5AE2A3DB3F1083DB2465002A /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		36C0FA821C86FAAE2F109037 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				16E4798A13F3EB1C274F2EF9 /* NextDueWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		794386278E986848AEF957A2 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B4DB4923AAC0C18E7DBD35A /* AppEnvironment.swift in Sources */,
+				53A7B7A5640709AA9799D7D0 /* AppLinks.swift in Sources */,
+				8F1422E60064525B82A3D688 /* AppSettings.swift in Sources */,
+				6DDBE885A63BE85D2CF37262 /* AttachmentStore.swift in Sources */,
+				054F54A7C5778DF5504F5CB4 /* Attachments.swift in Sources */,
+				495F992559CB4375C874B172 /* BackupService.swift in Sources */,
+				1B84F9DF37CFA96B9FDA2AE9 /* BudgetView.swift in Sources */,
+				A763FA5309B5E7D57CC884DB /* CSVExport.swift in Sources */,
+				8FE26387047013C8E94DB8CB /* Components.swift in Sources */,
+				367F6EAD72A2C4DEBBF3A04B /* DemoData.swift in Sources */,
+				372E26A409C0D93330F0A17D /* DocumentsView.swift in Sources */,
+				695815BC0A8286CD153E6716 /* ExpenseAnalysis.swift in Sources */,
+				DD2688EA12DDC45E6B895FE7 /* ExpenseEditors.swift in Sources */,
+				53647D778EA71DA9999A8337 /* ExpensesView.swift in Sources */,
+				B3BD623023425263B4AB68AD /* Formatters.swift in Sources */,
+				9C260F59A057D3D1EE29C8E6 /* GarageView.swift in Sources */,
+				A5F3444BF4791AE3E340D7E0 /* GaragoApp.swift in Sources */,
+				3418CDF18892B6EC9E5E3B6E /* InspectionLabels.swift in Sources */,
+				204BE92754CBF0B28CD1F61B /* InspectionsView.swift in Sources */,
+				A9AC8E47E7E47AE4A905E8CE /* IntroVideo.swift in Sources */,
+				1A5091387E22AD7DCB33EB52 /* Labels.swift in Sources */,
+				DF4E45633BF46B6232B5101F /* LaunchConfiguration.swift in Sources */,
+				AF08B20EFE1F4CA873049399 /* Logbook.swift in Sources */,
+				BBBC00A77E2F8D599C2506F3 /* LogbookTransfer.swift in Sources */,
+				AF54899F539B85E8C58CA255 /* MaintenanceView.swift in Sources */,
+				1516083A1CC513E24BC7E37A /* OCRService.swift in Sources */,
+				26DF155486F4496E7196B139 /* PDFComposer.swift in Sources */,
+				696D33430C35C27169C69A4D /* PaywallView.swift in Sources */,
+				60D2099EA7E4A76B0B9D8B4B /* ProStore.swift in Sources */,
+				D08D611DF43D5D73EE825044 /* QuickAddIntents.swift in Sources */,
+				BF4BCA355D959F93DBFAA0D5 /* ReadingsView.swift in Sources */,
+				A118869AA67A815993FF5625 /* ReminderEditor.swift in Sources */,
+				F64F6DD5A08EF1E579B31784 /* ReminderScheduler.swift in Sources */,
+				3FAF31522486CB5180F73260 /* ResaleDossier.swift in Sources */,
+				A5DA67E290CC7B1416664801 /* ResaleDossierView.swift in Sources */,
+				35F54945DC4DBDF63D9C1FD2 /* RootView.swift in Sources */,
+				3C1898A1DA72E7E42CF11B46 /* ScanFlowView.swift in Sources */,
+				DD4A2C7DA5A1DB41733C3AAA /* Schema.swift in Sources */,
+				44BBAABAC18793A4E394A3B8 /* ServiceEditor.swift in Sources */,
+				F4816A2508A73FACACBFA102 /* SettingsView.swift in Sources */,
+				31D39C17C043DFE8225E7BCB /* StoreLocation.swift in Sources */,
+				46796E26F953642AEE073D38 /* StringIdentifiable.swift in Sources */,
+				14084BE7429065994EFDA742 /* Theme.swift in Sources */,
+				4E6FC1EEEC7AA913B5BC50A7 /* VehicleDashboard.swift in Sources */,
+				F1C63BB78C83AB9508F6336D /* VehicleEditor.swift in Sources */,
+				7541B0DB6327E372AAD84A63 /* WidgetSync.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CFD6C0CD105485366D57E44A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF682162B916869E00404A87 /* ParcoursPrincipalUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAEA6BC45E49B642E9D11F18 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DEA49292D9B0AA3680BE7D5 /* BackupRestoreTests.swift in Sources */,
+				9F2ABBB9AEBC143B68E49E68 /* LogbookTests.swift in Sources */,
+				F21A2CFFDB7ACF1B89BD0550 /* OCRAndDossierTests.swift in Sources */,
+				BFA7AD644EBBC8F9A784B5F1 /* SchedulerAndStoreTests.swift in Sources */,
+				F5E5DA4FDDEFAF57DEE16089 /* SecondLotTests.swift in Sources */,
+				94A161D9733B64979EF9456B /* TestSupport.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		12C560682DB005363DA0B781 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6B60C9FE6495E1249A688CAC /* GaragoWidgets */;
+			targetProxy = EB079E34E40D7047B9F2DC35 /* PBXContainerItemProxy */;
+		};
+		16133C12AF27797E390B8EC0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 195299FFF809000C35AE60BD /* Garago */;
+			targetProxy = EE85233CA140F842C6B70CE9 /* PBXContainerItemProxy */;
+		};
+		B2BB75737D72651097E1D0E8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 195299FFF809000C35AE60BD /* Garago */;
+			targetProxy = E109FECDE08A34D0F3A8658A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3434372BF3689149FD7AFFCF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Garago/Resources/Garago.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Garago/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago;
+				PRODUCT_NAME = Garago;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		37DF364F69121BA1732130FF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Garago.app/Garago";
+			};
+			name = Release;
+		};
+		3B25B45FA75079766657660E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 95B46VW3ZB;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4F80602BA892D6C022F4141D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Garago.app/Garago";
+			};
+			name = Debug;
+		};
+		69BD29AE3C2E0292C925B9BF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GaragoWidgets/Widgets.entitlements;
+				INFOPLIST_FILE = GaragoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		746610ED476CE1434BCED40C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Garago;
+			};
+			name = Release;
+		};
+		923E1EA55AE2CBB5A8F42F2F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 95B46VW3ZB;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A4E0E43DC92BE5E4D2D80B55 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = GaragoWidgets/Widgets.entitlements;
+				INFOPLIST_FILE = GaragoWidgets/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.widgets;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		B946F6C129CF6D2F81536B99 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Garago/Resources/Garago.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = Garago/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago;
+				PRODUCT_NAME = Garago;
+				SDKROOT = iphoneos;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		F5C56F38D95C6A511E668CF4 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.manaprocess.garago.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Garago;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2FD3125C8393F1BB07AE5D6E /* Build configuration list for PBXNativeTarget "GaragoUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F5C56F38D95C6A511E668CF4 /* Debug */,
+				746610ED476CE1434BCED40C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4023949434B48853D02FCBF3 /* Build configuration list for PBXNativeTarget "GaragoWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				69BD29AE3C2E0292C925B9BF /* Debug */,
+				A4E0E43DC92BE5E4D2D80B55 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4333EE6742F12DEC0CD42FAD /* Build configuration list for PBXNativeTarget "Garago" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3434372BF3689149FD7AFFCF /* Debug */,
+				B946F6C129CF6D2F81536B99 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		66FF92CE05A12A33954BECCF /* Build configuration list for PBXNativeTarget "GaragoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F80602BA892D6C022F4141D /* Debug */,
+				37DF364F69121BA1732130FF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		FF3AFE9B4846770349C3D8A5 /* Build configuration list for PBXProject "Garago" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3B25B45FA75079766657660E /* Debug */,
+				923E1EA55AE2CBB5A8F42F2F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A2F6DE5692BCCF6E58C86AD4 /* XCLocalSwiftPackageReference "CarnetCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = CarnetCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		03A9A355D97C2145D7020375 /* CarnetCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CarnetCore;
+		};
+		7243A689AF95870B7A22F298 /* CarnetCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CarnetCore;
+		};
+		BFCB9365DE3951BE88451C63 /* CarnetCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CarnetCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 601185362A20C7C0E5610027 /* Project object */;
+}

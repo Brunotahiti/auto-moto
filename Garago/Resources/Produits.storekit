@@ -1,0 +1,37 @@
+{
+  "identifier" : "6F1C2A10-0001-4C0A-9A01-MONCARNET001",
+  "nonRenewingSubscriptions" : [ ],
+  "products" : [
+    {
+      "displayPrice" : "16.99",
+      "familyShareable" : false,
+      "internalID" : "6F1C2A10-0002-4C0A-9A01-MONCARNET002",
+      "localizations" : [
+        {
+          "description" : "Tous vos véhicules, scan des factures, graphiques, dossier de revente PDF. Achat unique.",
+          "displayName" : "Garago Pro",
+          "locale" : "fr"
+        },
+        {
+          "description" : "All your vehicles, invoice scanning, charts, resale PDF. One-time purchase.",
+          "displayName" : "Garago Pro",
+          "locale" : "en_US"
+        }
+      ],
+      "productID" : "com.manaprocess.garago.pro.lifetime",
+      "referenceName" : "Pro à vie",
+      "type" : "NonConsumable"
+    }
+  ],
+  "settings" : {
+    "_applicationInternalID" : "0",
+    "_developerTeamID" : "95B46VW3ZB",
+    "_failTransactionsEnabled" : false,
+    "_lastSynchronizedDate" : 0,
+    "_locale" : "fr",
+    "_storefront" : "FRA",
+    "_storeKitErrors" : [ ]
+  },
+  "subscriptionGroups" : [ ],
+  "version" : { "major" : 4, "minor" : 0 }
+}

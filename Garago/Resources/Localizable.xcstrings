@@ -1,0 +1,7657 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "": {},
+    "%@ (relevé du %@)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (reading from %@)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ (relevé du %2$@)"
+          }
+        }
+      }
+    },
+    "%@ : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ : %2$@"
+          }
+        }
+      }
+    },
+    "%@ est dans votre garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ is in your garage"
+          }
+        }
+      }
+    },
+    "%@ par heure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ per hour"
+          }
+        }
+      }
+    },
+    "%@ par mile": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ per mile"
+          }
+        }
+      }
+    },
+    "%@ pour 100 km": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ per 100 km"
+          }
+        }
+      }
+    },
+    "%@ · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@ · %2$@"
+          }
+        }
+      }
+    },
+    "%@, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@, %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "%1$@, %2$@"
+          }
+        }
+      }
+    },
+    "%lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld dépassées": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld overdue"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld overdue"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dépassée"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld dépassées"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld fiches": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld entry"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld entries"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fiche"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld fiches"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld interventions, de la plus récente à la plus ancienne.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld service."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld services, most recent first."
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld intervention."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld interventions, de la plus récente à la plus ancienne."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld véhicules et tout leur historique seront supprimés de cet iPhone.": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vehicle and its entire history will be deleted from this iPhone."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld vehicles and their entire history will be deleted from this iPhone."
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld véhicule et tout son historique seront supprimés de cet iPhone."
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld véhicules et tout leur historique seront supprimés de cet iPhone."
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld à venir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld upcoming"
+          }
+        }
+      }
+    },
+    "0": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0"
+          }
+        }
+      }
+    },
+    "12 mois": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "12 months"
+          }
+        }
+      }
+    },
+    "Absence de gage ou d’opposition déclarée par le vendeur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No lien or objection declared by the seller"
+          }
+        }
+      }
+    },
+    "Accessoires": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accessories"
+          }
+        }
+      }
+    },
+    "Accessoires fournis": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accessories included"
+          }
+        }
+      }
+    },
+    "Accidents ou sinistres déclarés par le vendeur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accidents or claims declared by the seller"
+          }
+        }
+      }
+    },
+    "Accès gratuit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free access"
+          }
+        }
+      }
+    },
+    "Achat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase"
+          }
+        }
+      }
+    },
+    "Achat Pro restauré.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro purchase restored."
+          }
+        }
+      }
+    },
+    "Achat d’occasion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buying used"
+          }
+        }
+      }
+    },
+    "Achat d’occasion complet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Complete used-purchase tools"
+          }
+        }
+      }
+    },
+    "Achat en attente de validation. Pro sera débloqué automatiquement dès qu’il sera approuvé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase awaiting approval. Pro will unlock automatically as soon as it is approved."
+          }
+        }
+      }
+    },
+    "Achat géré par Apple": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase handled by Apple"
+          }
+        }
+      }
+    },
+    "Achat restauré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase restored"
+          }
+        }
+      }
+    },
+    "Achat unique · sans abonnement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase · no subscription"
+          }
+        }
+      }
+    },
+    "Achat unique, sans abonnement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One-time purchase, no subscription."
+          }
+        }
+      }
+    },
+    "Affichage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View"
+          }
+        }
+      }
+    },
+    "Aide en ligne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Online help"
+          }
+        }
+      }
+    },
+    "Ajouter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add"
+          }
+        }
+      }
+    },
+    "Ajouter des détails (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add details (optional)"
+          }
+        }
+      }
+    },
+    "Ajouter quand même": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add anyway"
+          }
+        }
+      }
+    },
+    "Ajouter un document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a document"
+          }
+        }
+      }
+    },
+    "Ajouter un entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a service"
+          }
+        }
+      }
+    },
+    "Ajouter un plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a fill-up"
+          }
+        }
+      }
+    },
+    "Ajouter un point": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a point"
+          }
+        }
+      }
+    },
+    "Ajouter un premier relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a first reading"
+          }
+        }
+      }
+    },
+    "Ajouter un rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a reminder"
+          }
+        }
+      }
+    },
+    "Ajouter un relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a reading"
+          }
+        }
+      }
+    },
+    "Ajouter un véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a vehicle"
+          }
+        }
+      }
+    },
+    "Ajouter une dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add an expense"
+          }
+        }
+      }
+    },
+    "Ajouter une dépense, un plein ou une recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add an expense, a fill-up or a charge"
+          }
+        }
+      }
+    },
+    "Ajouter une ligne de détail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a detail line"
+          }
+        }
+      }
+    },
+    "Ajouter une note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a note"
+          }
+        }
+      }
+    },
+    "Ajouter une recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a charge"
+          }
+        }
+      }
+    },
+    "Ajouter une réparation envisagée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a planned repair"
+          }
+        }
+      }
+    },
+    "Ajoutez un relevé pour suivre ce seuil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a reading to track this threshold"
+          }
+        }
+      }
+    },
+    "Ajoutez un véhicule dans l’onglet Garage pour commencer son carnet d’entretien.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a vehicle in the Garage tab to start its maintenance logbook."
+          }
+        }
+      }
+    },
+    "Ajoutez un véhicule dans l’onglet Garage pour suivre ses dépenses.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a vehicle in the Garage tab to track its expenses."
+          }
+        }
+      }
+    },
+    "Ajoutez votre premier entretien : une date et une catégorie suffisent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your first service: a date and a category are enough."
+          }
+        }
+      }
+    },
+    "Ajoutez votre premier véhicule : voiture, moto, scooter, bateau, remorque… Le type et un nom suffisent pour commencer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add your first vehicle: car, motorcycle, scooter, boat, trailer… A type and a name are enough to get started."
+          }
+        }
+      }
+    },
+    "Amende": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine"
+          }
+        }
+      }
+    },
+    "Analyse": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Analysis"
+          }
+        }
+      }
+    },
+    "Analyse des dépenses": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expense analysis"
+          }
+        }
+      }
+    },
+    "Annonce": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listing"
+          }
+        }
+      }
+    },
+    "Annuler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "Annuler la lecture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel reading"
+          }
+        }
+      }
+    },
+    "Année": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Year"
+          }
+        }
+      }
+    },
+    "Anodes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anodes"
+          }
+        }
+      }
+    },
+    "Aperçu du dossier PDF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preview the PDF file"
+          }
+        }
+      }
+    },
+    "Aperçu · %lld pages": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Preview · %lld page"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Preview · %lld pages"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Aperçu · %lld page"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Aperçu · %lld pages"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Armement de sécurité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Safety equipment"
+          }
+        }
+      }
+    },
+    "Assistance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Support"
+          }
+        }
+      }
+    },
+    "Assurance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Insurance"
+          }
+        }
+      }
+    },
+    "Aucun": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Aucun achat à restaurer pour ce compte Apple.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No purchase to restore for this Apple Account."
+          }
+        }
+      }
+    },
+    "Aucun compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No meter"
+          }
+        }
+      }
+    },
+    "Aucun entretien enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No service recorded"
+          }
+        }
+      }
+    },
+    "Aucun entretien enregistré pour ce véhicule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No service recorded for this vehicle."
+          }
+        }
+      }
+    },
+    "Aucun entretien ne correspond à cette recherche ou à ce filtre.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No service matches this search or filter."
+          }
+        }
+      }
+    },
+    "Aucun entretien sélectionné.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No service selected."
+          }
+        }
+      }
+    },
+    "Aucun rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reminder"
+          }
+        }
+      }
+    },
+    "Aucun rappel pour ce véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reminder for this vehicle"
+          }
+        }
+      }
+    },
+    "Aucun relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reading"
+          }
+        }
+      }
+    },
+    "Aucun relevé pour l’instant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No reading yet"
+          }
+        }
+      }
+    },
+    "Aucun résultat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No results"
+          }
+        }
+      }
+    },
+    "Aucun suivi, aucune publicité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No tracking, no ads"
+          }
+        }
+      }
+    },
+    "Aucun véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No vehicle"
+          }
+        }
+      }
+    },
+    "Aucune": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "Aucune date n’a été reconnue. Saisissez-les à la main.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No date was recognized. Enter them by hand."
+          }
+        }
+      }
+    },
+    "Aucune dépense avec un montant entre le premier et le dernier relevé de la période.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No expense with an amount between the first and last reading of the period."
+          }
+        }
+      }
+    },
+    "Aucune dépense enregistrée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No expense recorded"
+          }
+        }
+      }
+    },
+    "Aucune dépense sur cette période": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No expense in this period"
+          }
+        }
+      }
+    },
+    "Aucune inspection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No inspection"
+          }
+        }
+      }
+    },
+    "Aucune valeur n’a pu être reconnue dans ce document.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No value could be recognized in this document."
+          }
+        }
+      }
+    },
+    "Aujourd’hui": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today"
+          }
+        }
+      }
+    },
+    "Autorisées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allowed"
+          }
+        }
+      }
+    },
+    "Autre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        }
+      }
+    },
+    "Autre document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other document"
+          }
+        }
+      }
+    },
+    "Autre dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other expense"
+          }
+        }
+      }
+    },
+    "Autre intervention": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other service"
+          }
+        }
+      }
+    },
+    "Autres dépenses": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other expenses"
+          }
+        }
+      }
+    },
+    "Avant d’acheter un véhicule d’occasion, préparez une liste de vérification adaptée à son type et notez ce que vous observez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Before buying a used vehicle, prepare a checklist suited to its type and note what you observe."
+          }
+        }
+      }
+    },
+    "Avec Pro : dépenses par mois, par poste et par véhicule, consommation et coût d’usage aux 100 km ou à l’heure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With Pro: expenses by month, by category and by vehicle, fuel consumption and running cost per 100 km or per hour."
+          }
+        }
+      }
+    },
+    "Balayez vers la droite pour marquer un rappel comme fait.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Swipe right to mark a reminder as done."
+          }
+        }
+      }
+    },
+    "Bateau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boat"
+          }
+        }
+      }
+    },
+    "Bateau ou jet-ski": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Boat or jet ski"
+          }
+        }
+      }
+    },
+    "Batterie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery"
+          }
+        }
+      }
+    },
+    "Batterie : âge et bornes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Battery: age and terminals"
+          }
+        }
+      }
+    },
+    "Batterie cellule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leisure battery"
+          }
+        }
+      }
+    },
+    "Batteries et coupe-circuit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Batteries and cut-off switch"
+          }
+        }
+      }
+    },
+    "Bougies": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spark plugs"
+          }
+        }
+      }
+    },
+    "Boîte et embrayage à l’essai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gearbox and clutch during the test drive"
+          }
+        }
+      }
+    },
+    "Bruits anormaux à l’essai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unusual noises during the test drive"
+          }
+        }
+      }
+    },
+    "Budget annuel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annual budget"
+          }
+        }
+      }
+    },
+    "Budget annuel, coût de possession, export de vos données et estimation des échéances.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annual budget, cost of ownership, data export and due-date estimates."
+          }
+        }
+      }
+    },
+    "Budget dépassé de %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Over budget by %@"
+          }
+        }
+      }
+    },
+    "Budget estimé par vous": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget estimated by you"
+          }
+        }
+      }
+    },
+    "Budget et coût": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget and cost"
+          }
+        }
+      }
+    },
+    "Budget et coût de possession": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget and cost of ownership"
+          }
+        }
+      }
+    },
+    "Budget mensuel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monthly budget"
+          }
+        }
+      }
+    },
+    "Budget ÷ 12": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget ÷ 12"
+          }
+        }
+      }
+    },
+    "Budget, export CSV et prévisions": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget, CSV export and forecasts"
+          }
+        }
+      }
+    },
+    "Cadre et butées de direction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frame and steering stops"
+          }
+        }
+      }
+    },
+    "Calculée sur %lld mois, de %@ à %@. Postes inclus : %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calculated over %lld month(s), from %@ to %@. Categories included: %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Calculée sur %1$lld mois, de %2$@ à %3$@. Postes inclus : %4$@."
+          }
+        }
+      }
+    },
+    "Cale et pompe de cale": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bilge and bilge pump"
+          }
+        }
+      }
+    },
+    "Camion": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Truck"
+          }
+        }
+      }
+    },
+    "Camping-car": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motorhome"
+          }
+        }
+      }
+    },
+    "Carburant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuel"
+          }
+        }
+      }
+    },
+    "Carnet d’entretien présenté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service book presented"
+          }
+        }
+      }
+    },
+    "Carnet supprimé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Logbook deleted"
+          }
+        }
+      }
+    },
+    "Carrosserie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bodywork"
+          }
+        }
+      }
+    },
+    "Carrosserie : alignements et jeux entre les panneaux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bodywork: panel alignment and gaps"
+          }
+        }
+      }
+    },
+    "Carénages : fissures ou traces de chute": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fairings: cracks or signs of a fall"
+          }
+        }
+      }
+    },
+    "Catégorie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category"
+          }
+        }
+      }
+    },
+    "Ce PDF contient trop de pages pour être lu automatiquement (12 au maximum).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This PDF has too many pages to be read automatically (12 at most)."
+          }
+        }
+      }
+    },
+    "Ce document est trop volumineux pour être lu automatiquement.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document is too large to be read automatically."
+          }
+        }
+      }
+    },
+    "Ce document n’a pas pu être lu.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document could not be read."
+          }
+        }
+      }
+    },
+    "Ce document semble illisible : aucun texte n’a été reconnu.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This document seems unreadable: no text was recognized."
+          }
+        }
+      }
+    },
+    "Ce fichier dépasse la taille maximale de 25 Mo.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file exceeds the 25 MB size limit."
+          }
+        }
+      }
+    },
+    "Ce fichier n’a pas pu être lu.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file could not be read."
+          }
+        }
+      }
+    },
+    "Ce fichier n’est pas une sauvegarde de Garago.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is not a Garago backup."
+          }
+        }
+      }
+    },
+    "Ce justificatif est déjà joint à un autre entretien.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This receipt is already attached to another service."
+          }
+        }
+      }
+    },
+    "Ce que vous observez": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "What you observe"
+          }
+        }
+      }
+    },
+    "Ce relevé est inférieur à celui du %@ (%@). Voulez-vous l’enregistrer quand même ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reading is lower than the one from %@ (%@). Save it anyway?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Ce relevé est inférieur à celui du %1$@ (%2$@). Voulez-vous l’enregistrer quand même ?"
+          }
+        }
+      }
+    },
+    "Ce relevé est supérieur à un relevé plus récent, celui du %@ (%@). Voulez-vous l’enregistrer quand même ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reading is higher than a more recent one, from %@ (%@). Save it anyway?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Ce relevé est supérieur à un relevé plus récent, celui du %1$@ (%2$@). Voulez-vous l’enregistrer quand même ?"
+          }
+        }
+      }
+    },
+    "Ce type de fichier n’est pas pris en charge. Choisissez une image ou un PDF.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file type is not supported. Choose an image or a PDF."
+          }
+        }
+      }
+    },
+    "Certificat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Certificate"
+          }
+        }
+      }
+    },
+    "Certificat d’immatriculation ou titre de propriété présent": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Registration certificate or title present"
+          }
+        }
+      }
+    },
+    "Ces fichiers contiennent vos dépenses et vos prestataires. Ils ne quittent l’app que si vous les partagez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "These files contain your expenses and service providers. They only leave the app if you share them."
+          }
+        }
+      }
+    },
+    "Cette année": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This year"
+          }
+        }
+      }
+    },
+    "Cette sauvegarde dépasse la taille maximale acceptée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This backup exceeds the maximum accepted size."
+          }
+        }
+      }
+    },
+    "Cette sauvegarde est incomplète ou endommagée. Votre carnet actuel n’a pas été modifié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This backup is incomplete or damaged. Your current logbook was not changed."
+          }
+        }
+      }
+    },
+    "Cette sauvegarde vient d’une version plus récente de l’app. Mettez l’app à jour, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This backup comes from a newer version of the app. Update the app, then try again."
+          }
+        }
+      }
+    },
+    "Changer d’unité modifie seulement l’affichage : les relevés enregistrés ne changent pas.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Changing the unit only changes the display: saved readings do not change."
+          }
+        }
+      }
+    },
+    "Changez de période ou enregistrez une dépense avec son montant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change the period or record an expense with its amount."
+          }
+        }
+      }
+    },
+    "Chaque devise a ses propres graphiques : aucun montant n’est converti.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each currency has its own charts: no amount is converted."
+          }
+        }
+      }
+    },
+    "Chargement du prix…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading price…"
+          }
+        }
+      }
+    },
+    "Chauffage et chauffe-eau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heating and water heater"
+          }
+        }
+      }
+    },
+    "Choisir dans Fichiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from Files"
+          }
+        }
+      }
+    },
+    "Choisir dans Fichiers (image ou PDF)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from Files (image or PDF)"
+          }
+        }
+      }
+    },
+    "Choisir dans Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose from Photos"
+          }
+        }
+      }
+    },
+    "Choisir un autre document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose another document"
+          }
+        }
+      }
+    },
+    "Choisir un véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a vehicle"
+          }
+        }
+      }
+    },
+    "Choisir une photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose a photo"
+          }
+        }
+      }
+    },
+    "Choisissez la facture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choose the invoice"
+          }
+        }
+      }
+    },
+    "Châssis : corrosion et soudures": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chassis: corrosion and welds"
+          }
+        }
+      }
+    },
+    "Circuit de gaz": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gas system"
+          }
+        }
+      }
+    },
+    "Circuit de refroidissement et turbine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cooling system and impeller"
+          }
+        }
+      }
+    },
+    "Circuit d’eau et pompe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Water system and pump"
+          }
+        }
+      }
+    },
+    "Climatisation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Air conditioning"
+          }
+        }
+      }
+    },
+    "Coffre documentaire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document vault"
+          }
+        }
+      }
+    },
+    "Coffre vide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empty vault"
+          }
+        }
+      }
+    },
+    "Comparaison": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparison"
+          }
+        }
+      }
+    },
+    "Comparer les inspections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compare inspections"
+          }
+        }
+      }
+    },
+    "Comparez vos inspections, exportez-les et convertissez-les en véhicule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compare your inspections, export them and convert them into a vehicle."
+          }
+        }
+      }
+    },
+    "Compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meter"
+          }
+        }
+      }
+    },
+    "Compteur (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meter (optional)"
+          }
+        }
+      }
+    },
+    "Compteur au moment de l’entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meter at the time of service"
+          }
+        }
+      }
+    },
+    "Compteur suivi": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracked meter"
+          }
+        }
+      }
+    },
+    "Confidentialité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        }
+      }
+    },
+    "Consommable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumable"
+          }
+        }
+      }
+    },
+    "Consommation de carburant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fuel consumption"
+          }
+        }
+      }
+    },
+    "Consultation seule : sans l’offre Pro, un seul véhicule est modifiable. Les données de ce véhicule sont conservées et sauvegardées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "View only: without Pro, only one vehicle can be edited. This vehicle’s data is kept and backed up."
+          }
+        }
+      }
+    },
+    "Contacter l’assistance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contact support"
+          }
+        }
+      }
+    },
+    "Contenu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contents"
+          }
+        }
+      }
+    },
+    "Continuer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue"
+          }
+        }
+      }
+    },
+    "Contrôle technique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technical inspection"
+          }
+        }
+      }
+    },
+    "Contrôle technique présenté et daté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Technical inspection presented and dated"
+          }
+        }
+      }
+    },
+    "Convertir en véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convert to vehicle"
+          }
+        }
+      }
+    },
+    "Convertir en véhicule ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convert to vehicle?"
+          }
+        }
+      }
+    },
+    "Coque : chocs, osmose ou réparations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hull: impacts, osmosis or repairs"
+          }
+        }
+      }
+    },
+    "Coque et carénage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hull and antifouling"
+          }
+        }
+      }
+    },
+    "Corriger": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fix"
+          }
+        }
+      }
+    },
+    "Corrosion visible": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visible corrosion"
+          }
+        }
+      }
+    },
+    "Courroie de distribution": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timing belt"
+          }
+        }
+      }
+    },
+    "Coût de possession": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cost of ownership"
+          }
+        }
+      }
+    },
+    "Coût d’usage enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded running cost"
+          }
+        }
+      }
+    },
+    "Coût si revente à ce prix": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cost if sold at this price"
+          }
+        }
+      }
+    },
+    "Coût à ce jour": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cost to date"
+          }
+        }
+      }
+    },
+    "Créer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create"
+          }
+        }
+      }
+    },
+    "Créer et partager": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create and share"
+          }
+        }
+      }
+    },
+    "Créer le prochain rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create the next reminder"
+          }
+        }
+      }
+    },
+    "Créer le véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create the vehicle"
+          }
+        }
+      }
+    },
+    "Créer un rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a reminder"
+          }
+        }
+      }
+    },
+    "Créer une sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a backup"
+          }
+        }
+      }
+    },
+    "Créer une sauvegarde ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a backup?"
+          }
+        }
+      }
+    },
+    "Créez un rappel par date, par distance ou par heures : contrôle technique, vidange, assurance…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create a reminder by date, distance or hours: inspection, oil change, insurance…"
+          }
+        }
+      }
+    },
+    "Créée le": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Created on"
+          }
+        }
+      }
+    },
+    "C’est l’énergie remise dans la batterie d’après vos recharges, pas la consommation mesurée par le véhicule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is the energy put back into the battery according to your charges, not the consumption measured by the vehicle."
+          }
+        }
+      }
+    },
+    "Dans %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In %@"
+          }
+        }
+      }
+    },
+    "Dans %lld jours": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "In %lld day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "In %lld days"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dans %lld jour"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dans %lld jours"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Date": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date"
+          }
+        }
+      }
+    },
+    "Date du document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document date"
+          }
+        }
+      }
+    },
+    "Date du relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading date"
+          }
+        }
+      }
+    },
+    "Date d’achat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase date"
+          }
+        }
+      }
+    },
+    "Date d’achat connue": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase date known"
+          }
+        }
+      }
+    },
+    "Date d’expiration": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expiry date"
+          }
+        }
+      }
+    },
+    "Date d’échéance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due date"
+          }
+        }
+      }
+    },
+    "Date, prestataire, total et compteur proposés à partir d’une photo ou d’un PDF, sur l’iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date, provider, total and meter suggested from a photo or a PDF, on your iPhone."
+          }
+        }
+      }
+    },
+    "Date, prestataire, total et compteur sont recherchés dans le texte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Date, provider, total and meter are searched for in the text."
+          }
+        }
+      }
+    },
+    "Dates": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dates"
+          }
+        }
+      }
+    },
+    "Dates proposées : vérifiez-les avant d’enregistrer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggested dates: check them before saving."
+          }
+        }
+      }
+    },
+    "Demandées au premier rappel daté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Requested with the first dated reminder"
+          }
+        }
+      }
+    },
+    "Dernier entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last service"
+          }
+        }
+      }
+    },
+    "Dernier relevé : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last reading: %@"
+          }
+        }
+      }
+    },
+    "Dernier relevé le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Last reading on %@"
+          }
+        }
+      }
+    },
+    "Description": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Description"
+          }
+        }
+      }
+    },
+    "Devise": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Currency"
+          }
+        }
+      }
+    },
+    "Devise des graphiques": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chart currency"
+          }
+        }
+      }
+    },
+    "Devise par défaut": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default currency"
+          }
+        }
+      }
+    },
+    "Devise à vérifier : elle n’a pas pu être déterminée avec certitude.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Currency to check: it could not be determined with certainty."
+          }
+        }
+      }
+    },
+    "Diagnostic": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diagnostics"
+          }
+        }
+      }
+    },
+    "Direction et commandes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steering and controls"
+          }
+        }
+      }
+    },
+    "Distance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distance"
+          }
+        }
+      }
+    },
+    "Distance annoncée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Advertised distance"
+          }
+        }
+      }
+    },
+    "Distance au compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Odometer distance"
+          }
+        }
+      }
+    },
+    "Distance et heures": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distance and hours"
+          }
+        }
+      }
+    },
+    "Distribution : date du dernier remplacement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Timing belt: date of last replacement"
+          }
+        }
+      }
+    },
+    "Document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document"
+          }
+        }
+      }
+    },
+    "Document enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document saved"
+          }
+        }
+      }
+    },
+    "Document importé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Document imported"
+          }
+        }
+      }
+    },
+    "Documents": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents"
+          }
+        }
+      }
+    },
+    "Dossier de revente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resale file"
+          }
+        }
+      }
+    },
+    "Dossier de revente PDF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resale PDF file"
+          }
+        }
+      }
+    },
+    "Dossier du véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle file"
+          }
+        }
+      }
+    },
+    "Dossier d’entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenance file"
+          }
+        }
+      }
+    },
+    "Dossier d’entretien — %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenance file — %@"
+          }
+        }
+      }
+    },
+    "Dossier non généré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File not generated"
+          }
+        }
+      }
+    },
+    "Dossier établi à partir des informations saisies par le propriétaire dans Garago · Édité le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "File based on information entered by the owner in Garago · Issued on %@"
+          }
+        }
+      }
+    },
+    "Dossier-entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenance-file"
+          }
+        }
+      }
+    },
+    "Doublon probable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Likely duplicate"
+          }
+        }
+      }
+    },
+    "Du %@ au %@, sur %@. Postes inclus : %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From %@ to %@, over %@. Categories included: %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Du %1$@ au %2$@, sur %3$@. Postes inclus : %4$@."
+          }
+        }
+      }
+    },
+    "Débloquer Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock Pro"
+          }
+        }
+      }
+    },
+    "Découvrir l’offre Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discover Pro"
+          }
+        }
+      }
+    },
+    "Déjà converti en véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Already converted to a vehicle"
+          }
+        }
+      }
+    },
+    "Démarrage à froid": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cold start"
+          }
+        }
+      }
+    },
+    "Démarrer un carnet vide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start an empty logbook"
+          }
+        }
+      }
+    },
+    "Démarrer un carnet vide ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Start an empty logbook?"
+          }
+        }
+      }
+    },
+    "Dépassée de %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue by %@"
+          }
+        }
+      }
+    },
+    "Dépassée depuis %lld jours": {
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Overdue by %lld day"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Overdue by %lld days"
+                }
+              }
+            }
+          }
+        },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dépassée depuis %lld jour"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Dépassée depuis %lld jours"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expense"
+          }
+        }
+      }
+    },
+    "Dépense enregistrée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expense saved"
+          }
+        }
+      }
+    },
+    "Dépenses": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses"
+          }
+        }
+      }
+    },
+    "Dépenses enregistrées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recorded expenses"
+          }
+        }
+      }
+    },
+    "Dépenses par mois": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses by month"
+          }
+        }
+      }
+    },
+    "Dépenses par mois, par poste et par véhicule, consommation, coût aux 100 km ou à l’heure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses by month, by category and by vehicle, consumption, cost per 100 km or per hour."
+          }
+        }
+      }
+    },
+    "Dépenses saisies entre le premier et le dernier relevé de la période, rapportées à la distance ou aux heures relevées. Le prix d’achat n’est pas compté.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expenses entered between the first and last reading of the period, divided by the distance or hours recorded. The purchase price is not counted."
+          }
+        }
+      }
+    },
+    "Détail": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        }
+      }
+    },
+    "Détail (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details (optional)"
+          }
+        }
+      }
+    },
+    "Détails": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Details"
+          }
+        }
+      }
+    },
+    "Détecté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detected"
+          }
+        }
+      }
+    },
+    "En bref": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At a glance"
+          }
+        }
+      }
+    },
+    "En cours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In progress"
+          }
+        }
+      }
+    },
+    "En faire mon véhicule actif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make it my active vehicle"
+          }
+        }
+      }
+    },
+    "Enregistrer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "Enregistrer quand même": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save anyway"
+          }
+        }
+      }
+    },
+    "Entre pleins complets, sur %@ et %@.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Between full fill-ups, over %@ and %@."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Entre pleins complets, sur %1$@ et %2$@."
+          }
+        }
+      }
+    },
+    "Entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenance"
+          }
+        }
+      }
+    },
+    "Entretien enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service saved"
+          }
+        }
+      }
+    },
+    "Entretiens": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Services"
+          }
+        }
+      }
+    },
+    "Entretiens à présenter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Services to include"
+          }
+        }
+      }
+    },
+    "Entretiens, pleins, recharges, assurance, parking : chaque fiche apparaît ici, une seule fois.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Services, fill-ups, charges, insurance, parking: each entry appears here, once only."
+          }
+        }
+      }
+    },
+    "Essai": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test drive"
+          }
+        }
+      }
+    },
+    "Essai en mer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sea trial"
+          }
+        }
+      }
+    },
+    "Estimation : ce scénario repose sur la valeur que vous saisissez. Ce n’est pas une cote ni une valeur garantie.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimate: this scenario relies on the value you enter. It is not a market value or a guaranteed price."
+          }
+        }
+      }
+    },
+    "Estimation : entre le %@ et le %@, d’après vos relevés (dernier relevé le %@).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimate: between %@ and %@, based on your readings (last reading on %@)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Estimation : entre le %1$@ et le %2$@, d’après vos relevés (dernier relevé le %3$@)."
+          }
+        }
+      }
+    },
+    "Expiration : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expiry: %@"
+          }
+        }
+      }
+    },
+    "Expire le": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expires on"
+          }
+        }
+      }
+    },
+    "Expire le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expires on %@"
+          }
+        }
+      }
+    },
+    "Expiré le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Expired on %@"
+          }
+        }
+      }
+    },
+    "Export CSV": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSV export"
+          }
+        }
+      }
+    },
+    "Export impossible": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export failed"
+          }
+        }
+      }
+    },
+    "Exporter en CSV": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export as CSV"
+          }
+        }
+      }
+    },
+    "Exporter et partager": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export and share"
+          }
+        }
+      }
+    },
+    "Exporter le récapitulatif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Export the summary"
+          }
+        }
+      }
+    },
+    "Facture d’achat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase invoice"
+          }
+        }
+      }
+    },
+    "Factures d’entretien présentées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service invoices presented"
+          }
+        }
+      }
+    },
+    "Facultatif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional"
+          }
+        }
+      }
+    },
+    "Facultatif. Une facture ancienne ne remplace pas un relevé plus récent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional. An old invoice does not replace a more recent reading."
+          }
+        }
+      }
+    },
+    "Fait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Fait le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done on %@"
+          }
+        }
+      }
+    },
+    "Fermer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "Feux et prise électrique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lights and electrical plug"
+          }
+        }
+      }
+    },
+    "Fichiers CSV en UTF-8, séparateur point-virgule, dates au format AAAA-MM-JJ, montants avec un point décimal et une colonne devise. Les relevés donnent la valeur affichée et la valeur normalisée (km ou heures).": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSV files in UTF-8, semicolon separator, dates in YYYY-MM-DD format, amounts with a decimal point and a currency column. Readings give the displayed value and the normalized value (km or hours)."
+          }
+        }
+      }
+    },
+    "Filtres": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filters"
+          }
+        }
+      }
+    },
+    "Financement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Financing"
+          }
+        }
+      }
+    },
+    "Fonction Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro feature"
+          }
+        }
+      }
+    },
+    "Frein à inertie et frein de parc": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overrun brake and parking brake"
+          }
+        }
+      }
+    },
+    "Freinage en ligne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straight-line braking"
+          }
+        }
+      }
+    },
+    "Freins": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brakes"
+          }
+        }
+      }
+    },
+    "Freins : disques et plaquettes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brakes: discs and pads"
+          }
+        }
+      }
+    },
+    "Fuites visibles sous le véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visible leaks under the vehicle"
+          }
+        }
+      }
+    },
+    "Garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garage"
+          }
+        }
+      }
+    },
+    "Garage ou prestataire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garage or provider"
+          }
+        }
+      }
+    },
+    "Garago": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garago"
+          }
+        }
+      }
+    },
+    "Garago Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garago Pro"
+          }
+        }
+      }
+    },
+    "Garantie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warranty"
+          }
+        }
+      }
+    },
+    "Gelcoat ou flotteurs : état général": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gelcoat or tubes: general condition"
+          }
+        }
+      }
+    },
+    "Graphiques et coût d’usage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charts and running cost"
+          }
+        }
+      }
+    },
+    "Heures": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hours"
+          }
+        }
+      }
+    },
+    "Heures annoncées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Advertised hours"
+          }
+        }
+      }
+    },
+    "Heures au compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hour meter"
+          }
+        }
+      }
+    },
+    "Heures d’utilisation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hours of use"
+          }
+        }
+      }
+    },
+    "Heures moteur relevées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engine hours recorded"
+          }
+        }
+      }
+    },
+    "Historique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "History"
+          }
+        }
+      }
+    },
+    "Historique d’entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maintenance history"
+          }
+        }
+      }
+    },
+    "Hivernage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Winterizing"
+          }
+        }
+      }
+    },
+    "Hybride": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hybrid"
+          }
+        }
+      }
+    },
+    "Hybride rechargeable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plug-in hybrid"
+          }
+        }
+      }
+    },
+    "Hélice et embase": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Propeller and lower unit"
+          }
+        }
+      }
+    },
+    "Identification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Identification"
+          }
+        }
+      }
+    },
+    "Identité du vendeur conforme aux papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seller’s identity matches the papers"
+          }
+        }
+      }
+    },
+    "Il manque deux pleins complets avec un relevé de compteur pour calculer la consommation.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two full fill-ups with a meter reading are needed to calculate consumption."
+          }
+        }
+      }
+    },
+    "Il manque deux recharges avec un relevé de distance.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two charges with a distance reading are needed."
+          }
+        }
+      }
+    },
+    "Il manque deux relevés de compteur sur la période pour calculer le coût d’usage.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Two meter readings in the period are needed to calculate the running cost."
+          }
+        }
+      }
+    },
+    "Immatriculation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "License plate"
+          }
+        }
+      }
+    },
+    "Indiquez la périodicité de votre carnet constructeur ou de votre garagiste : l’app ne l’invente pas. Elle sert à proposer le rappel suivant quand celui-ci est fait.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the interval from your owner’s manual or your mechanic: the app does not make one up. It is used to suggest the next reminder when this one is done."
+          }
+        }
+      }
+    },
+    "Informations à inclure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Information to include"
+          }
+        }
+      }
+    },
+    "Inspection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspection"
+          }
+        }
+      }
+    },
+    "Inspection avant achat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pre-purchase inspection"
+          }
+        }
+      }
+    },
+    "Inspections": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspections"
+          }
+        }
+      }
+    },
+    "Joindre le document et saisir l’entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attach the document and enter the service"
+          }
+        }
+      }
+    },
+    "Joindre un justificatif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attach a receipt"
+          }
+        }
+      }
+    },
+    "Justificatif : %@, %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receipt: %@, %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Justificatif : %1$@, %2$@"
+          }
+        }
+      }
+    },
+    "Justificatif PDF": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PDF receipt"
+          }
+        }
+      }
+    },
+    "Justificatif photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo receipt"
+          }
+        }
+      }
+    },
+    "Justificatifs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Receipts"
+          }
+        }
+      }
+    },
+    "Justificatifs joints": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attached receipts"
+          }
+        }
+      }
+    },
+    "Kilomètres": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kilometers"
+          }
+        }
+      }
+    },
+    "Kit chaîne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain kit"
+          }
+        }
+      }
+    },
+    "Kit chaîne : tension et usure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chain kit: tension and wear"
+          }
+        }
+      }
+    },
+    "L": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L"
+          }
+        }
+      }
+    },
+    "La comparaison, l’export et la conversion des inspections font partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Comparing, exporting and converting inspections are part of Pro."
+          }
+        }
+      }
+    },
+    "La consommation se calcule entre deux pleins complets. Un plein partiel est compté dans le calcul, mais ne sert pas de borne.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consumption is calculated between two full fill-ups. A partial fill-up is counted in the calculation but is not used as a boundary."
+          }
+        }
+      }
+    },
+    "La devise par défaut est proposée dans les nouveaux formulaires. Chaque montant garde sa propre devise. La langue et l’apparence suivent les réglages de l’iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The default currency is suggested in new forms. Each amount keeps its own currency. Language and appearance follow your iPhone settings."
+          }
+        }
+      }
+    },
+    "La lecture se fait entièrement sur votre iPhone, sans connexion. Vous vérifierez chaque valeur avant d’enregistrer.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading happens entirely on your iPhone, without a connection. You will check every value before saving."
+          }
+        }
+      }
+    },
+    "La liste proposée dépend du type. Vous pourrez modifier, ajouter ou retirer des points.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The suggested list depends on the type. You can edit, add or remove points."
+          }
+        }
+      }
+    },
+    "La recherche sur tout le garage fait partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Searching the whole garage is part of Pro."
+          }
+        }
+      }
+    },
+    "La restauration n’a pas abouti. Vérifiez votre connexion, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The restore did not complete. Check your connection, then try again."
+          }
+        }
+      }
+    },
+    "La sauvegarde est un fichier unique qui contient tout votre carnet et ses pièces jointes. Elle est gratuite. Restaurer une sauvegarde remplace le carnet présent sur cet iPhone.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A backup is a single file containing your whole logbook and its attachments. It is free. Restoring a backup replaces the logbook on this iPhone."
+          }
+        }
+      }
+    },
+    "La sauvegarde n’a pas pu être créée. Vérifiez l’espace libre de l’iPhone, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The backup could not be created. Check your iPhone’s free space, then try again."
+          }
+        }
+      }
+    },
+    "La valeur courante est le relevé le plus récent par date. Un relevé saisi avec un entretien, un plein ou une recharge se modifie depuis cette fiche.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The current value is the most recent reading by date. A reading entered with a service, a fill-up or a charge is edited from that entry."
+          }
+        }
+      }
+    },
+    "Laissez vide si vous ne connaissez pas le montant : ce n’est pas la même chose que zéro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leave blank if you do not know the amount: it is not the same as zero."
+          }
+        }
+      }
+    },
+    "Le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On %@"
+          }
+        }
+      }
+    },
+    "Le PDF n’a pas pu être créé. Vérifiez l’espace libre de l’iPhone, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The PDF could not be created. Check your iPhone’s free space, then try again."
+          }
+        }
+      }
+    },
+    "Le budget additionne le prix demandé et les montants que vous saisissez, par devise. Ce n’est ni une expertise ni un avis sur la fiabilité.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The budget adds the asking price and the amounts you enter, by currency. It is neither an appraisal nor an opinion on reliability."
+          }
+        }
+      }
+    },
+    "Le budget se suit dans une seule devise. Les dépenses saisies dans une autre devise sont listées à part, sans conversion.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The budget is tracked in a single currency. Expenses entered in another currency are listed separately, without conversion."
+          }
+        }
+      }
+    },
+    "Le budget, l’export CSV et les prévisions font partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Budget, CSV export and forecasts are part of Pro."
+          }
+        }
+      }
+    },
+    "Le carnet actuel est conservé sur l’iPhone mais ne sera plus affiché. Vous pourrez ensuite restaurer une sauvegarde.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The current logbook is kept on the iPhone but will no longer be shown. You can then restore a backup."
+          }
+        }
+      }
+    },
+    "Le carnet manuel, les rappels, les documents, les listes d’achat d’occasion et la sauvegarde restent gratuits.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The manual logbook, reminders, documents, used-purchase checklists and backup remain free."
+          }
+        }
+      }
+    },
+    "Le carnet n’a pas pu être ouvert": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The logbook could not be opened"
+          }
+        }
+      }
+    },
+    "Le carnet n’a pas pu être supprimé. Rien n’a été modifié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The logbook could not be deleted. Nothing was changed."
+          }
+        }
+      }
+    },
+    "Le contenu de cette sauvegarde est incohérent. Votre carnet actuel n’a pas été modifié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The contents of this backup are inconsistent. Your current logbook was not changed."
+          }
+        }
+      }
+    },
+    "Le dossier de revente PDF fait partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The resale PDF file is part of Pro."
+          }
+        }
+      }
+    },
+    "Le fichier contient des données privées : immatriculations, numéros de série, factures et documents. Rangez-le dans un endroit sûr et ne le partagez qu’avec des personnes de confiance.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file contains private data: license plates, serial numbers, invoices and documents. Keep it in a safe place and share it only with people you trust."
+          }
+        }
+      }
+    },
+    "Le rappel devient dû à la première échéance atteinte.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reminder becomes due at the first threshold reached."
+          }
+        }
+      }
+    },
+    "Le scan des factures et des documents fait partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning invoices and documents is part of Pro."
+          }
+        }
+      }
+    },
+    "Le scan utilise la reconnaissance de texte d’iOS, sans connexion. Aucun document n’est envoyé à un service en ligne.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanning uses iOS text recognition, without a connection. No document is sent to an online service."
+          }
+        }
+      }
+    },
+    "Le type et le nom suffisent. Tout le reste est facultatif et modifiable plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A type and a name are enough. Everything else is optional and can be changed later."
+          }
+        }
+      }
+    },
+    "Lecture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading"
+          }
+        }
+      }
+    },
+    "Lecture des factures sur l’appareil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invoice reading on the device"
+          }
+        }
+      }
+    },
+    "Lecture du document…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading the document…"
+          }
+        }
+      }
+    },
+    "Les deux compteurs sont suivis séparément.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Both meters are tracked separately."
+          }
+        }
+      }
+    },
+    "Les documents sont inclus dans vos sauvegardes. Ils ne sont jamais ajoutés au dossier de revente sans votre choix.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Documents are included in your backups. They are never added to the resale file unless you choose to."
+          }
+        }
+      }
+    },
+    "Les fichiers n’ont pas pu être créés. Vérifiez l’espace libre de l’iPhone, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The files could not be created. Check your iPhone’s free space, then try again."
+          }
+        }
+      }
+    },
+    "Les graphiques et statistiques font partie de Pro.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charts and statistics are part of Pro."
+          }
+        }
+      }
+    },
+    "Les inspections sont des brouillons : elles ne comptent pas dans vos véhicules.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Inspections are drafts: they do not count as your vehicles."
+          }
+        }
+      }
+    },
+    "Les notifications ne concernent que les rappels datés. Refusées, vos rappels restent visibles dans l’app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications only concern dated reminders. If declined, your reminders remain visible in the app."
+          }
+        }
+      }
+    },
+    "Les notifications sont désactivées pour cette app : le rappel reste visible ici. Vous pouvez les activer dans Réglages > Notifications.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications are turned off for this app: the reminder remains visible here. You can turn them on in Settings > Notifications."
+          }
+        }
+      }
+    },
+    "Les points « Sans objet » ne sont pas comptés. Cette progression mesure votre visite, pas l’état du véhicule.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Not applicable” points are not counted. This progress measures your visit, not the condition of the vehicle."
+          }
+        }
+      }
+    },
+    "Les relevés de la période ne progressent pas : le coût d’usage ne peut pas être calculé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The readings in this period do not increase: the running cost cannot be calculated."
+          }
+        }
+      }
+    },
+    "Les relevés des pleins ne progressent pas : vérifiez-les pour obtenir la consommation.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The fill-up readings do not increase: check them to get the consumption."
+          }
+        }
+      }
+    },
+    "Les relevés des recharges ne progressent pas : vérifiez-les.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The charge readings do not increase: check them."
+          }
+        }
+      }
+    },
+    "Les seuils de compteur dépendent des relevés que vous saisissez : ils sont vérifiés à chaque relevé et à l’ouverture de l’app, sans notification.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meter thresholds depend on the readings you enter: they are checked at each reading and when the app opens, without a notification."
+          }
+        }
+      }
+    },
+    "Libellé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label"
+          }
+        }
+      }
+    },
+    "Libellé (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Label (optional)"
+          }
+        }
+      }
+    },
+    "Libellé de l’intervention": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service label"
+          }
+        }
+      }
+    },
+    "Lieu (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place (optional)"
+          }
+        }
+      }
+    },
+    "Liquide de refroidissement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coolant"
+          }
+        }
+      }
+    },
+    "Lire les dates du document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the document’s dates"
+          }
+        }
+      }
+    },
+    "L’accès gratuit comprend un véhicule actif. Pro en ajoute autant que vous voulez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free access includes one active vehicle. Pro adds as many as you want."
+          }
+        }
+      }
+    },
+    "L’achat Pro passe par l’App Store. L’app ne voit ni votre carte ni vos coordonnées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Pro purchase goes through the App Store. The app sees neither your card nor your contact details."
+          }
+        }
+      }
+    },
+    "L’achat est indisponible pour le moment.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase is unavailable right now."
+          }
+        }
+      }
+    },
+    "L’achat est indisponible pour le moment. Vérifiez votre connexion, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase is unavailable right now. Check your connection, then try again."
+          }
+        }
+      }
+    },
+    "L’achat n’a pas abouti. Vous n’avez pas été débité. Réessayez dans un instant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase did not go through. You were not charged. Try again in a moment."
+          }
+        }
+      }
+    },
+    "L’app ne contient ni publicité, ni outil de mesure d’audience, ni suivi publicitaire.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The app contains no ads, no analytics tools and no ad tracking."
+          }
+        }
+      }
+    },
+    "L’essentiel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The essentials"
+          }
+        }
+      }
+    },
+    "L’historique et la saisie de vos dépenses restent gratuits et illimités.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The history and entry of your expenses remain free and unlimited."
+          }
+        }
+      }
+    },
+    "L’opération a échoué. Votre carnet actuel n’a pas été modifié.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The operation failed. Your current logbook was not changed."
+          }
+        }
+      }
+    },
+    "Main-d’œuvre": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Labor"
+          }
+        }
+      }
+    },
+    "Manuel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual"
+          }
+        }
+      }
+    },
+    "Marque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Make"
+          }
+        }
+      }
+    },
+    "Marquer comme fait": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mark as done"
+          }
+        }
+      }
+    },
+    "Me le rappeler": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remind me"
+          }
+        }
+      }
+    },
+    "Miles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Miles"
+          }
+        }
+      }
+    },
+    "Modifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "Modifier la dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit expense"
+          }
+        }
+      }
+    },
+    "Modifier la recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit charge"
+          }
+        }
+      }
+    },
+    "Modifier le plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit fill-up"
+          }
+        }
+      }
+    },
+    "Modifier le rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit reminder"
+          }
+        }
+      }
+    },
+    "Modifier le relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit reading"
+          }
+        }
+      }
+    },
+    "Modifier le véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit vehicle"
+          }
+        }
+      }
+    },
+    "Modifier l’entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit service"
+          }
+        }
+      }
+    },
+    "Modèle": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Model"
+          }
+        }
+      }
+    },
+    "Mois": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Month"
+          }
+        }
+      }
+    },
+    "Mon garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My garage"
+          }
+        }
+      }
+    },
+    "Montant": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amount"
+          }
+        }
+      }
+    },
+    "Montant de la ligne": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Line amount"
+          }
+        }
+      }
+    },
+    "Montant estimé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimated amount"
+          }
+        }
+      }
+    },
+    "Montant non renseigné": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amount not entered"
+          }
+        }
+      }
+    },
+    "Moteur : démarrage et témoin de refroidissement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Engine: start-up and cooling tell-tale"
+          }
+        }
+      }
+    },
+    "Moto": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Motorcycle"
+          }
+        }
+      }
+    },
+    "Moyenne mensuelle : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monthly average: %@"
+          }
+        }
+      }
+    },
+    "Mécanique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mechanical"
+          }
+        }
+      }
+    },
+    "Nature": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kind"
+          }
+        }
+      }
+    },
+    "Nettoyage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cleaning"
+          }
+        }
+      }
+    },
+    "Nom affiché": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display name"
+          }
+        }
+      }
+    },
+    "Nom de l’annonce": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listing name"
+          }
+        }
+      }
+    },
+    "Nom de l’annonce ou du véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Listing or vehicle name"
+          }
+        }
+      }
+    },
+    "Nombre de clés et double fournis": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number of keys and spare provided"
+          }
+        }
+      }
+    },
+    "Nombre de propriétaires précédents indiqué": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Number of previous owners stated"
+          }
+        }
+      }
+    },
+    "Non comptées dans ce budget (autre devise) : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not counted in this budget (other currency): %@"
+          }
+        }
+      }
+    },
+    "Note": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note"
+          }
+        }
+      }
+    },
+    "Note (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note (optional)"
+          }
+        }
+      }
+    },
+    "Note : %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note: %@"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notes"
+          }
+        }
+      }
+    },
+    "Notes personnelles de visite, sans valeur d’expertise · Édité le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Personal visit notes, not an expert appraisal · Issued on %@"
+          }
+        }
+      }
+    },
+    "Notes privées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Private notes"
+          }
+        }
+      }
+    },
+    "Notez votre compteur de temps en temps : les rappels par distance ou par heures en dépendent.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Note your meter from time to time: reminders by distance or hours depend on it."
+          }
+        }
+      }
+    },
+    "Notifications": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notifications"
+          }
+        }
+      }
+    },
+    "Nouveau document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New document"
+          }
+        }
+      }
+    },
+    "Nouveau plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New fill-up"
+          }
+        }
+      }
+    },
+    "Nouveau rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New reminder"
+          }
+        }
+      }
+    },
+    "Nouveau relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New reading"
+          }
+        }
+      }
+    },
+    "Nouveau véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New vehicle"
+          }
+        }
+      }
+    },
+    "Nouvel entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New service"
+          }
+        }
+      }
+    },
+    "Nouvelle dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New expense"
+          }
+        }
+      }
+    },
+    "Nouvelle inspection": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New inspection"
+          }
+        }
+      }
+    },
+    "Nouvelle recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New charge"
+          }
+        }
+      }
+    },
+    "Numéro de coque ou de série": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hull or serial number"
+          }
+        }
+      }
+    },
+    "Numéro de série": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serial number"
+          }
+        }
+      }
+    },
+    "Numéro de série identique sur le véhicule et les papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Serial number identical on the vehicle and the papers"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Observé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Observed"
+          }
+        }
+      }
+    },
+    "Offre Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Opération annulée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Operation cancelled."
+          }
+        }
+      }
+    },
+    "Ouverture du carnet…": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening the logbook…"
+          }
+        }
+      }
+    },
+    "Ouvre le formulaire de plein du véhicule affiché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the fill-up form for the displayed vehicle."
+          }
+        }
+      }
+    },
+    "Ouvre le formulaire de recharge du véhicule affiché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the charge form for the displayed vehicle."
+          }
+        }
+      }
+    },
+    "Ouvre le formulaire de relevé de compteur du véhicule affiché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the meter reading form for the displayed vehicle."
+          }
+        }
+      }
+    },
+    "Ouvre le formulaire d’entretien du véhicule affiché.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the service form for the displayed vehicle."
+          }
+        }
+      }
+    },
+    "Ouvre l’aperçu": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opens the preview"
+          }
+        }
+      }
+    },
+    "Ouvrir les réglages de l’iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open iPhone Settings"
+          }
+        }
+      }
+    },
+    "Par défaut, les notes privées, l’immatriculation, le numéro de série et les justificatifs ne sont pas inclus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By default, private notes, the license plate, the serial number and receipts are not included."
+          }
+        }
+      }
+    },
+    "Par mois": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By month"
+          }
+        }
+      }
+    },
+    "Par poste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By category"
+          }
+        }
+      }
+    },
+    "Par poste, %@ et %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By category, %@ and %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Par poste, %1$@ et %2$@"
+          }
+        }
+      }
+    },
+    "Par véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "By vehicle"
+          }
+        }
+      }
+    },
+    "Parking": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parking"
+          }
+        }
+      }
+    },
+    "Partager": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      }
+    },
+    "Pas de compte, pas de serveur : véhicules, factures, documents et rappels sont enregistrés uniquement dans l’app.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No account, no server: vehicles, invoices, documents and reminders are stored only in the app."
+          }
+        }
+      }
+    },
+    "Passer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Skip"
+          }
+        }
+      }
+    },
+    "Peinture : différences de teinte ou reprises": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paint: shade differences or touch-ups"
+          }
+        }
+      }
+    },
+    "Pensez à créer une sauvegarde avant : cette action est définitive.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consider creating a backup first: this action is permanent."
+          }
+        }
+      }
+    },
+    "Photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo"
+          }
+        }
+      }
+    },
+    "Photo non ajoutée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photo not added"
+          }
+        }
+      }
+    },
+    "Photos": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Photos"
+          }
+        }
+      }
+    },
+    "Pièce": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Part"
+          }
+        }
+      }
+    },
+    "Pièce jointe": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attachment"
+          }
+        }
+      }
+    },
+    "Pièce non ajoutée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attachment not added"
+          }
+        }
+      }
+    },
+    "Pièces jointes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attachments"
+          }
+        }
+      }
+    },
+    "Pièces, consommables, main-d’œuvre : utile pour retrouver une référence.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parts, consumables, labor: useful for finding a part number later."
+          }
+        }
+      }
+    },
+    "Plancher ou berceau": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floor or cradle"
+          }
+        }
+      }
+    },
+    "Plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill-up"
+          }
+        }
+      }
+    },
+    "Plein complet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full fill-up"
+          }
+        }
+      }
+    },
+    "Plein enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill-up saved"
+          }
+        }
+      }
+    },
+    "Plein partiel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Partial fill-up"
+          }
+        }
+      }
+    },
+    "Pleins": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fill-ups"
+          }
+        }
+      }
+    },
+    "Plus tard": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Later"
+          }
+        }
+      }
+    },
+    "Pneus": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tires"
+          }
+        }
+      }
+    },
+    "Pneus : usure et date de fabrication": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tires: wear and manufacturing date"
+          }
+        }
+      }
+    },
+    "Point à vérifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point to check"
+          }
+        }
+      }
+    },
+    "Points ajoutés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Added points"
+          }
+        }
+      }
+    },
+    "Points examinés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Points checked"
+          }
+        }
+      }
+    },
+    "Points examinés : %lld sur %lld": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Points checked: %lld of %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Points examinés : %1$lld sur %2$lld"
+          }
+        }
+      }
+    },
+    "Politique de confidentialité complète": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Full privacy policy"
+          }
+        }
+      }
+    },
+    "Pont et tableau arrière": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deck and transom"
+          }
+        }
+      }
+    },
+    "Poste": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Category"
+          }
+        }
+      }
+    },
+    "Prendre une photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Take a photo"
+          }
+        }
+      }
+    },
+    "Prestataire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provider"
+          }
+        }
+      }
+    },
+    "Prestataire et description": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Provider and description"
+          }
+        }
+      }
+    },
+    "Prestataires": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Providers"
+          }
+        }
+      }
+    },
+    "Prix de revente réel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Actual resale price"
+          }
+        }
+      }
+    },
+    "Prix demandé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Asking price"
+          }
+        }
+      }
+    },
+    "Prix d’achat": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase price"
+          }
+        }
+      }
+    },
+    "Prix d’achat + dépenses des postes retenus − prix de revente réel, par devise. Sans prix de revente, c’est le coût cumulé à ce jour.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase price + expenses in the selected categories − actual resale price, by currency. Without a resale price, this is the cumulative cost to date."
+          }
+        }
+      }
+    },
+    "Prix payé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Price paid"
+          }
+        }
+      }
+    },
+    "Prix payés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prices paid"
+          }
+        }
+      }
+    },
+    "Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        }
+      }
+    },
+    "Pro actif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro active"
+          }
+        }
+      }
+    },
+    "Pro est actif sur cet appareil": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro is active on this device"
+          }
+        }
+      }
+    },
+    "Pro est débloqué. Merci !": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro is unlocked. Thank you!"
+          }
+        }
+      }
+    },
+    "Prochaine échéance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next due"
+          }
+        }
+      }
+    },
+    "Précisez le type (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Specify the type (optional)"
+          }
+        }
+      }
+    },
+    "Préférences": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preferences"
+          }
+        }
+      }
+    },
+    "Préparez votre visite avec une liste de vérification.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prepare your visit with a checklist."
+          }
+        }
+      }
+    },
+    "Péage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Toll"
+          }
+        }
+      }
+    },
+    "Période": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Period"
+          }
+        }
+      }
+    },
+    "Périodicité (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Interval (optional)"
+          }
+        }
+      }
+    },
+    "Quad": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quad"
+          }
+        }
+      }
+    },
+    "Quad ou SSV": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quad or side-by-side"
+          }
+        }
+      }
+    },
+    "Quantité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quantity"
+          }
+        }
+      }
+    },
+    "Ralenti stable": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Steady idle"
+          }
+        }
+      }
+    },
+    "Rangez ici l’assurance, la carte grise, le contrôle technique, la facture d’achat… Ils restent lisibles sans connexion.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep your insurance, registration, inspection report, purchase invoice here… They remain readable offline."
+          }
+        }
+      }
+    },
+    "Rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder"
+          }
+        }
+      }
+    },
+    "Rappel enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder saved"
+          }
+        }
+      }
+    },
+    "Rappels": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminders"
+          }
+        }
+      }
+    },
+    "Rappels terminés (%lld)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed reminders (%lld)"
+          }
+        }
+      }
+    },
+    "Recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge"
+          }
+        }
+      }
+    },
+    "Recharge enregistrée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charge saved"
+          }
+        }
+      }
+    },
+    "Recharges": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Charges"
+          }
+        }
+      }
+    },
+    "Recherche dans tout le garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Search the whole garage"
+          }
+        }
+      }
+    },
+    "Refusées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Declined"
+          }
+        }
+      }
+    },
+    "Relevé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading"
+          }
+        }
+      }
+    },
+    "Relevé enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading saved"
+          }
+        }
+      }
+    },
+    "Relevé manuel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual reading"
+          }
+        }
+      }
+    },
+    "Relevé à confirmer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reading to confirm"
+          }
+        }
+      }
+    },
+    "Relevés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Readings"
+          }
+        }
+      }
+    },
+    "Relevés de compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meter readings"
+          }
+        }
+      }
+    },
+    "Remorque": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trailer"
+          }
+        }
+      }
+    },
+    "Remorque fournie : état et papiers": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trailer included: condition and papers"
+          }
+        }
+      }
+    },
+    "Remorque ou caravane": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trailer or caravan"
+          }
+        }
+      }
+    },
+    "Remplacer mon carnet par cette sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replace my logbook with this backup"
+          }
+        }
+      }
+    },
+    "Renseignez le prix d’achat dans la fiche du véhicule pour l’inclure.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the purchase price in the vehicle details to include it."
+          }
+        }
+      }
+    },
+    "Restaurer mes achats": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "Restaurer remplace entièrement le carnet présent sur cet iPhone par le contenu de cette sauvegarde. Si la restauration échoue, votre carnet actuel est conservé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restoring completely replaces the logbook on this iPhone with the contents of this backup. If the restore fails, your current logbook is kept."
+          }
+        }
+      }
+    },
+    "Restaurer une sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore a backup"
+          }
+        }
+      }
+    },
+    "Reste %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ left"
+          }
+        }
+      }
+    },
+    "Retirer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove"
+          }
+        }
+      }
+    },
+    "Retirer ce justificatif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove this receipt"
+          }
+        }
+      }
+    },
+    "Retirer la photo": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove photo"
+          }
+        }
+      }
+    },
+    "Retrouvez une référence ou un prestataire sur tous vos véhicules.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Find a part number or a provider across all your vehicles."
+          }
+        }
+      }
+    },
+    "Roue de secours": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spare wheel"
+          }
+        }
+      }
+    },
+    "Roue de secours ou kit de réparation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spare wheel or repair kit"
+          }
+        }
+      }
+    },
+    "Roue jockey": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jockey wheel"
+          }
+        }
+      }
+    },
+    "Roulements": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bearings"
+          }
+        }
+      }
+    },
+    "Roulements : jeu et bruit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bearings: play and noise"
+          }
+        }
+      }
+    },
+    "Rubrique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Section"
+          }
+        }
+      }
+    },
+    "Réessayer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        }
+      }
+    },
+    "Réf. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ref. %@"
+          }
+        }
+      }
+    },
+    "Réfrigérateur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Refrigerator"
+          }
+        }
+      }
+    },
+    "Référence (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Part number (optional)"
+          }
+        }
+      }
+    },
+    "Réglages": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "Réparation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Repair"
+          }
+        }
+      }
+    },
+    "Réparations envisagées": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Planned repairs"
+          }
+        }
+      }
+    },
+    "Révision": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Service"
+          }
+        }
+      }
+    },
+    "Sa pièce jointe et son rappel seront supprimés aussi.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its attachment and reminder will be deleted too."
+          }
+        }
+      }
+    },
+    "Saisi avec un entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entered with a service"
+          }
+        }
+      }
+    },
+    "Saisi avec un plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entered with a fill-up"
+          }
+        }
+      }
+    },
+    "Saisi avec une recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entered with a charge"
+          }
+        }
+      }
+    },
+    "Saisissez 0 pour une recharge gratuite. Laissez vide si vous ne connaissez pas le montant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter 0 for a free charge. Leave blank if you do not know the amount."
+          }
+        }
+      }
+    },
+    "Sans compteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No meter"
+          }
+        }
+      }
+    },
+    "Sans compteur, les rappels se font par date.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without a meter, reminders are by date."
+          }
+        }
+      }
+    },
+    "Sans l’offre Pro, un seul véhicule est modifiable. Vos autres véhicules restent consultables et figurent dans vos sauvegardes. Rien n’est supprimé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without Pro, only one vehicle can be edited. Your other vehicles remain viewable and are included in your backups. Nothing is deleted."
+          }
+        }
+      }
+    },
+    "Sans motorisation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No engine"
+          }
+        }
+      }
+    },
+    "Sans objet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not applicable"
+          }
+        }
+      }
+    },
+    "Sans relevé, ce plein ne peut pas servir de borne au calcul de consommation.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Without a reading, this fill-up cannot be used as a boundary for the consumption calculation."
+          }
+        }
+      }
+    },
+    "Sans échéance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No due date"
+          }
+        }
+      }
+    },
+    "Sauvegarde": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup"
+          }
+        }
+      }
+    },
+    "Sauvegarde restaurée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Backup restored"
+          }
+        }
+      }
+    },
+    "Scan des factures": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invoice scanning"
+          }
+        }
+      }
+    },
+    "Scanner": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan"
+          }
+        }
+      }
+    },
+    "Scanner une facture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan an invoice"
+          }
+        }
+      }
+    },
+    "Scooter": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scooter"
+          }
+        }
+      }
+    },
+    "Scooter ou cyclomoteur": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scooter or moped"
+          }
+        }
+      }
+    },
+    "Scénario de revente": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resale scenario"
+          }
+        }
+      }
+    },
+    "Sellerie et bâches": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upholstery and covers"
+          }
+        }
+      }
+    },
+    "Ses entretiens, relevés, dépenses, rappels, documents et pièces jointes seront supprimés définitivement. Pensez à faire une sauvegarde avant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its services, readings, expenses, reminders, documents and attachments will be permanently deleted. Consider making a backup first."
+          }
+        }
+      }
+    },
+    "Seules les informations que vous avez renseignées sont affichées. Aucune note ni classement n’est calculé.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the information you entered is shown. No score or ranking is calculated."
+          }
+        }
+      }
+    },
+    "Seuls les montants que vous avez saisis sont comptés. Chaque fiche compte une seule fois.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only the amounts you entered are counted. Each entry counts once."
+          }
+        }
+      }
+    },
+    "Son relevé de compteur et ses justificatifs seront supprimés aussi. Les échéances seront recalculées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Its meter reading and receipts will be deleted too. Due dates will be recalculated."
+          }
+        }
+      }
+    },
+    "Station (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Station (optional)"
+          }
+        }
+      }
+    },
+    "Stationnement longue durée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Long-term storage"
+          }
+        }
+      }
+    },
+    "Suggestion pour ce type de véhicule : vous pouvez la changer. Les rappels peuvent se faire par date ou par heures.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestion for this type of vehicle: you can change it. Reminders can be by date or by hours."
+          }
+        }
+      }
+    },
+    "Suggestions pour ce véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suggestions for this vehicle"
+          }
+        }
+      }
+    },
+    "Supprime tous les véhicules, entretiens, dépenses, rappels, documents et pièces jointes de cet iPhone. Votre achat Pro n’est pas concerné.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deletes all vehicles, services, expenses, reminders, documents and attachments from this iPhone. Your Pro purchase is not affected."
+          }
+        }
+      }
+    },
+    "Supprimer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "Supprimer ce document": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this document"
+          }
+        }
+      }
+    },
+    "Supprimer ce document ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this document?"
+          }
+        }
+      }
+    },
+    "Supprimer ce plein": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this fill-up"
+          }
+        }
+      }
+    },
+    "Supprimer ce plein ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this fill-up?"
+          }
+        }
+      }
+    },
+    "Supprimer ce rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this reminder"
+          }
+        }
+      }
+    },
+    "Supprimer ce rappel ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this reminder?"
+          }
+        }
+      }
+    },
+    "Supprimer ce véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this vehicle"
+          }
+        }
+      }
+    },
+    "Supprimer ce véhicule ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this vehicle?"
+          }
+        }
+      }
+    },
+    "Supprimer cet entretien": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this service"
+          }
+        }
+      }
+    },
+    "Supprimer cet entretien ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this service?"
+          }
+        }
+      }
+    },
+    "Supprimer cette dépense": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this expense"
+          }
+        }
+      }
+    },
+    "Supprimer cette dépense ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this expense?"
+          }
+        }
+      }
+    },
+    "Supprimer cette recharge": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this charge"
+          }
+        }
+      }
+    },
+    "Supprimer cette recharge ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete this charge?"
+          }
+        }
+      }
+    },
+    "Supprimer le carnet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the logbook"
+          }
+        }
+      }
+    },
+    "Supprimer le carnet ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the logbook?"
+          }
+        }
+      }
+    },
+    "Supprimer le véhicule et son carnet": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the vehicle and its logbook"
+          }
+        }
+      }
+    },
+    "Sur %@ et %@ rechargés.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Over %@ and %@ charged."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Sur %1$@ et %2$@ rechargés."
+          }
+        }
+      }
+    },
+    "Suspension et amortisseurs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspension and shock absorbers"
+          }
+        }
+      }
+    },
+    "Suspension et direction": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspension and steering"
+          }
+        }
+      }
+    },
+    "Tableau de bord : voyants allumés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dashboard: warning lights on"
+          }
+        }
+      }
+    },
+    "Taxes et immatriculation": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taxes and registration"
+          }
+        }
+      }
+    },
+    "Tenue de cap en ligne droite": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tracking in a straight line"
+          }
+        }
+      }
+    },
+    "Terminer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        }
+      }
+    },
+    "Terminé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Completed"
+          }
+        }
+      }
+    },
+    "Thermique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Combustion"
+          }
+        }
+      }
+    },
+    "Titre (facultatif)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title (optional)"
+          }
+        }
+      }
+    },
+    "Titre du rappel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reminder title"
+          }
+        }
+      }
+    },
+    "Titre, prestataire, référence, notes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Title, provider, part number, notes"
+          }
+        }
+      }
+    },
+    "Toit et lanterneaux": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roof and skylights"
+          }
+        }
+      }
+    },
+    "Total des entretiens présentés": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total of the services shown"
+          }
+        }
+      }
+    },
+    "Total du détail : %@. Seul le total payé compte dans le bilan : le détail n’est jamais ajouté en plus.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Detail total: %@. Only the total paid counts in the summary: the detail is never added on top."
+          }
+        }
+      }
+    },
+    "Total payé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Total paid"
+          }
+        }
+      }
+    },
+    "Touchez un mois du graphique pour afficher ses valeurs.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap a month on the chart to show its values."
+          }
+        }
+      }
+    },
+    "Tous les": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every"
+          }
+        }
+      }
+    },
+    "Tous mes véhicules": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All my vehicles"
+          }
+        }
+      }
+    },
+    "Tous vos véhicules": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All your vehicles"
+          }
+        }
+      }
+    },
+    "Tout": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "Tout inclure": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Include all"
+          }
+        }
+      }
+    },
+    "Tout le garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Whole garage"
+          }
+        }
+      }
+    },
+    "Tout retirer": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove all"
+          }
+        }
+      }
+    },
+    "Tout supprimer définitivement ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permanently delete everything?"
+          }
+        }
+      }
+    },
+    "Toutes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All"
+          }
+        }
+      }
+    },
+    "Toutes les": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every"
+          }
+        }
+      }
+    },
+    "Toutes les catégories": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All categories"
+          }
+        }
+      }
+    },
+    "Transmission et embrayage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Transmission and clutch"
+          }
+        }
+      }
+    },
+    "Turbine": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impeller"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type"
+          }
+        }
+      }
+    },
+    "Tête d’attelage et câble de rupture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coupling head and breakaway cable"
+          }
+        }
+      }
+    },
+    "Un entretien existe déjà pour ce véhicule à la même date, avec le même montant.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A service already exists for this vehicle on the same date, with the same amount."
+          }
+        }
+      }
+    },
+    "Un historique d’entretien propre à remettre à l’acheteur, sans vos informations privées.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A clean maintenance history to hand to the buyer, without your private information."
+          }
+        }
+      }
+    },
+    "Un rappel daté est créé pour ce document : il apparaît dans l’onglet Entretien.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A dated reminder is created for this document: it appears in the Maintenance tab."
+          }
+        }
+      }
+    },
+    "Un véhicule actif, carnet manuel illimité.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One active vehicle, unlimited manual logbook."
+          }
+        }
+      }
+    },
+    "Un véhicule est créé dans votre garage avec le type, la marque, le modèle, l’année, le prix et le compteur de cette inspection. L’inspection est conservée.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A vehicle is created in your garage with the type, make, model, year, price and meter from this inspection. The inspection is kept."
+          }
+        }
+      }
+    },
+    "Une notification est prévue 7 jours avant et le jour même, à 9 h.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A notification is scheduled 7 days before and on the day itself, at 9 a.m."
+          }
+        }
+      }
+    },
+    "Une sauvegarde, un PDF ou un fichier CSV ne quittent l’app que lorsque vous choisissez de les partager.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A backup, a PDF or a CSV file only leaves the app when you choose to share it."
+          }
+        }
+      }
+    },
+    "Unité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unit"
+          }
+        }
+      }
+    },
+    "Unité de distance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Distance unit"
+          }
+        }
+      }
+    },
+    "Utilitaire": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Van"
+          }
+        }
+      }
+    },
+    "Utilitaire ou fourgon": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Van or utility vehicle"
+          }
+        }
+      }
+    },
+    "VIN ou numéro de série": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "VIN or serial number"
+          }
+        }
+      }
+    },
+    "Valable jusqu’au %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valid until %@"
+          }
+        }
+      }
+    },
+    "Valeur courante": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current value"
+          }
+        }
+      }
+    },
+    "Valeur de revente estimée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estimated resale value"
+          }
+        }
+      }
+    },
+    "Variateur et courroie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variator and belt"
+          }
+        }
+      }
+    },
+    "Variateur et courroie : date du dernier remplacement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Variator and belt: date of last replacement"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
+        }
+      }
+    },
+    "Version de l’app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App version"
+          }
+        }
+      }
+    },
+    "Vibrations à différents régimes": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vibrations at different engine speeds"
+          }
+        }
+      }
+    },
+    "Vidange": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oil change"
+          }
+        }
+      }
+    },
+    "Vidéo de présentation de Garago": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Garago intro video"
+          }
+        }
+      }
+    },
+    "Vitrages et pare-brise": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows and windshield"
+          }
+        }
+      }
+    },
+    "Vitres, rétroviseurs et verrouillage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Windows, mirrors and locking"
+          }
+        }
+      }
+    },
+    "Voir les valeurs": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show values"
+          }
+        }
+      }
+    },
+    "Voir l’offre Pro": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "Voiture": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Car"
+          }
+        }
+      }
+    },
+    "Voiture, moto, bateau, remorque : autant de véhicules actifs que vous voulez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Car, motorcycle, boat, trailer: as many active vehicles as you want."
+          }
+        }
+      }
+    },
+    "Voiturette": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Microcar"
+          }
+        }
+      }
+    },
+    "Voiturette ou microcar": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Microcar or light quadricycle"
+          }
+        }
+      }
+    },
+    "Volume": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volume"
+          }
+        }
+      }
+    },
+    "Vos données n’ont pas été modifiées. Vérifiez l’espace libre de l’iPhone, puis réessayez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your data was not changed. Check your iPhone’s free space, then try again."
+          }
+        }
+      }
+    },
+    "Vos données restent sur votre iPhone": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your data stays on your iPhone"
+          }
+        }
+      }
+    },
+    "Vos factures peuvent contenir votre nom, votre adresse ou d’autres informations personnelles. Vérifiez l’aperçu avant de partager.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your invoices may contain your name, your address or other personal information. Check the preview before sharing."
+          }
+        }
+      }
+    },
+    "Vos observations": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your observations"
+          }
+        }
+      }
+    },
+    "Votre garage est vide": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your garage is empty"
+          }
+        }
+      }
+    },
+    "Vous achetez d’occasion ?": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buying used?"
+          }
+        }
+      }
+    },
+    "Vous décidez de ce qui sort de l’app": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You decide what leaves the app"
+          }
+        }
+      }
+    },
+    "Vous pouvez commencer son carnet maintenant, ou plus tard.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can start its logbook now, or later."
+          }
+        }
+      }
+    },
+    "Véhicule": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle"
+          }
+        }
+      }
+    },
+    "Véhicule actif": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active vehicle"
+          }
+        }
+      }
+    },
+    "Véhicule affiché": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Displayed vehicle"
+          }
+        }
+      }
+    },
+    "Véhicule ajouté": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle added"
+          }
+        }
+      }
+    },
+    "Véhicule créé dans votre garage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle created in your garage"
+          }
+        }
+      }
+    },
+    "Véhicule enregistré": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle saved"
+          }
+        }
+      }
+    },
+    "Véhicule supprimé": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicle deleted"
+          }
+        }
+      }
+    },
+    "Véhicules": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vehicles"
+          }
+        }
+      }
+    },
+    "Vérification": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review"
+          }
+        }
+      }
+    },
+    "Vérifiez les valeurs proposées, corrigez-les si besoin, puis enregistrez.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check the suggested values, correct them if needed, then save."
+          }
+        }
+      }
+    },
+    "h": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "h"
+          }
+        }
+      }
+    },
+    "kWh": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "kWh"
+          }
+        }
+      }
+    },
+    "mois": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "months"
+          }
+        }
+      }
+    },
+    "réf. %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ref. %@"
+          }
+        }
+      }
+    },
+    "sur %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "of %@"
+          }
+        }
+      }
+    },
+    "« Restaurer mes achats » récupère l’achat Pro lié à votre compte Apple. Pour récupérer vos données, utilisez « Restaurer une sauvegarde » plus bas.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "“Restore purchases” recovers the Pro purchase linked to your Apple Account. To recover your data, use “Restore a backup” below."
+          }
+        }
+      }
+    },
+    "À l’enregistrement, l’app demandera l’autorisation d’envoyer une notification pour cette date.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When you save, the app will ask for permission to send a notification for this date."
+          }
+        }
+      }
+    },
+    "À un seuil de distance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At a distance threshold"
+          }
+        }
+      }
+    },
+    "À un seuil d’heures": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "At an hours threshold"
+          }
+        }
+      }
+    },
+    "À une date": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On a date"
+          }
+        }
+      }
+    },
+    "À venir": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Upcoming"
+          }
+        }
+      }
+    },
+    "À vérifier": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To check"
+          }
+        }
+      }
+    },
+    "Échappement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exhaust"
+          }
+        }
+      }
+    },
+    "Échappement : fumée et bruit": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exhaust: smoke and noise"
+          }
+        }
+      }
+    },
+    "Échéance": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due"
+          }
+        }
+      }
+    },
+    "Échéance aujourd’hui · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due today · %@"
+          }
+        }
+      }
+    },
+    "Échéance dans %lld jours · %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due in %lld days · %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Échéance dans %1$lld jours · %2$@"
+          }
+        }
+      }
+    },
+    "Échéance dépassée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overdue"
+          }
+        }
+      }
+    },
+    "Échéance proche": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due soon"
+          }
+        }
+      }
+    },
+    "Échéances": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Due dates"
+          }
+        }
+      }
+    },
+    "Éclairage": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lighting"
+          }
+        }
+      }
+    },
+    "Éclairage et clignotants": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lights and turn signals"
+          }
+        }
+      }
+    },
+    "Édité le %@": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Issued on %@"
+          }
+        }
+      }
+    },
+    "Électricité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Electrical"
+          }
+        }
+      }
+    },
+    "Électrique": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Electric"
+          }
+        }
+      }
+    },
+    "Électronique de bord": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Onboard electronics"
+          }
+        }
+      }
+    },
+    "Énergie": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy"
+          }
+        }
+      }
+    },
+    "Énergie rechargée": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy charged"
+          }
+        }
+      }
+    },
+    "Énergie rechargée pour 100 km": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy charged per 100 km"
+          }
+        }
+      }
+    },
+    "Énergie rechargée pour 100 miles": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Energy charged per 100 miles"
+          }
+        }
+      }
+    },
+    "Équipement": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equipment"
+          }
+        }
+      }
+    },
+    "Équipements": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Equipment"
+          }
+        }
+      }
+    },
+    "Étanchéité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sealing"
+          }
+        }
+      }
+    },
+    "Étanchéité (caravane)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sealing (caravan)"
+          }
+        }
+      }
+    },
+    "Étanchéité de la cellule : traces d’humidité": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Living area sealing: signs of damp"
+          }
+        }
+      }
+    },
+    "État visuel": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visual condition"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

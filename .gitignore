@@ -1,0 +1,12 @@
+.DS_Store
+DerivedData/
+build/
+.build/
+*.xcuserstate
+xcuserdata/
+.swiftpm/
+*.xcresult
+
+# Illustrations sources en pleine résolution (aussi disponibles dans le compte Higgsfield)
+docs/visuels/*.png
+!docs/visuels/icone.orig.png
