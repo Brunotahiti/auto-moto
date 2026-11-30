@@ -45,6 +45,11 @@ Tout est local : pas de compte, pas de serveur, pas de SDK tiers, aucune requêt
 - Lancée par `simctl` (hors Xcode), l’app n’a pas le fichier StoreKit local : l’écran d’achat affiche « indisponible ». Pour voir le prix, lancer depuis Xcode.
 - Après un changement de signature de fonction, une compilation incrémentale a déjà produit une erreur d’édition de liens : `touch` du fichier appelant, ou nettoyer `build/`.
 
+- Captures App Store : d’autres sessions utilisent les mêmes simulateurs (rotation, autre app au premier plan, lien « ◀ autre app »
+  dans la barre d’état). Utiliser le simulateur dédié `Garago-Captures` :
+  `DOSSIER=docs/app-store/captures-brutes/iPhone-18-Pro-Max tools/captures.sh "Garago-Captures"`, puis **regarder chaque capture**
+  (un écran pris en pleine transition sort vide ou grisé).
+
 ## Identifiants provisoires
 
 Voir le tableau du `README.md` et `docs/app-store/a-fournir.md`. Ils deviennent définitifs à la première soumission.

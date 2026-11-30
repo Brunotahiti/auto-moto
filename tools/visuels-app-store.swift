@@ -50,29 +50,61 @@ let titres: [String: [(String, String)]] = [
 ]
 let decor = charge("docs/visuels/decor-captures.png")
 let W = 1320, H = 2868
+/// Une capture brute dans un cadre de téléphone, sur le décor, avec son titre.
+func compose(langue: String, source: String, titre: String, sortie: String) {
+    let c = contexte(W, H)
+    // Décor en remplissage.
+    let e = max(CGFloat(W) / CGFloat(decor.width), CGFloat(H) / CGFloat(decor.height))
+    let dw = CGFloat(decor.width) * e, dh = CGFloat(decor.height) * e
+    c.draw(decor, in: CGRect(x: (CGFloat(W) - dw) / 2, y: (CGFloat(H) - dh) / 2, width: dw, height: dh))
+    texte(titre, arrondie(104, .bold), .white, CGRect(x: 60, y: H - 470, width: W - 120, height: 330), .center, interligne: 1.02)
+    // Capture dans un cadre de téléphone qui sort par le bas.
+    let capture = charge("docs/app-store/captures-brutes/iPhone-18-Pro-Max/\(langue)/\(source).jpg")
+    let lw: CGFloat = 1060, lh = lw * CGFloat(capture.height) / CGFloat(capture.width)
+    let ecran = CGRect(x: (CGFloat(W) - lw) / 2, y: CGFloat(H) - 560 - lh, width: lw, height: lh)
+    let cadre = ecran.insetBy(dx: -18, dy: -18)
+    c.saveGState()
+    c.setShadow(offset: CGSize(width: 0, height: -30), blur: 90, color: NSColor.black.withAlphaComponent(0.45).cgColor)
+    c.addPath(CGPath(roundedRect: cadre, cornerWidth: 148, cornerHeight: 148, transform: nil))
+    c.setFillColor(NSColor(white: 0.07, alpha: 1).cgColor); c.fillPath()
+    c.restoreGState()
+    c.saveGState()
+    c.addPath(CGPath(roundedRect: ecran, cornerWidth: 130, cornerHeight: 130, transform: nil)); c.clip()
+    c.draw(capture, in: ecran)
+    c.restoreGState()
+    enregistre(c, sortie)
+}
 for (langue, liste) in titres.sorted(by: { $0.key > $1.key }) {
     for (nom, titre) in liste {
-        let c = contexte(W, H)
-        // Décor en remplissage.
-        let e = max(CGFloat(W) / CGFloat(decor.width), CGFloat(H) / CGFloat(decor.height))
-        let dw = CGFloat(decor.width) * e, dh = CGFloat(decor.height) * e
-        c.draw(decor, in: CGRect(x: (CGFloat(W) - dw) / 2, y: (CGFloat(H) - dh) / 2, width: dw, height: dh))
-        texte(titre, arrondie(104, .bold), .white, CGRect(x: 60, y: H - 470, width: W - 120, height: 330), .center, interligne: 1.02)
-        // Capture dans un cadre de téléphone qui sort par le bas.
-        let capture = charge("docs/app-store/captures-brutes/iPhone-18-Pro-Max/\(langue)/\(nom).jpg")
-        let lw: CGFloat = 1060, lh = lw * CGFloat(capture.height) / CGFloat(capture.width)
-        let ecran = CGRect(x: (CGFloat(W) - lw) / 2, y: CGFloat(H) - 560 - lh, width: lw, height: lh)
-        let cadre = ecran.insetBy(dx: -18, dy: -18)
-        c.saveGState()
-        c.setShadow(offset: CGSize(width: 0, height: -30), blur: 90, color: NSColor.black.withAlphaComponent(0.45).cgColor)
-        c.addPath(CGPath(roundedRect: cadre, cornerWidth: 148, cornerHeight: 148, transform: nil))
-        c.setFillColor(NSColor(white: 0.07, alpha: 1).cgColor); c.fillPath()
-        c.restoreGState()
-        c.saveGState()
-        c.addPath(CGPath(roundedRect: ecran, cornerWidth: 130, cornerHeight: 130, transform: nil)); c.clip()
-        c.draw(capture, in: ecran)
-        c.restoreGState()
-        enregistre(c, "docs/app-store/captures/iPhone-18-Pro-Max/\(langue)/\(nom).jpg")
+        compose(langue: langue, source: nom, titre: titre, sortie: "docs/app-store/captures/iPhone-18-Pro-Max/\(langue)/\(nom).jpg")
+    }
+}
+
+// MARK: Pages produit personnalisées
+// Chaque page reprend les captures dans un ordre adapté à son public ; un titre vide reprend celui de la page par défaut.
+
+let titresSupplementaires: [String: [String: String]] = [
+    "fr": ["06-garage-scooter": "Scooter ou moto,\nrien n’est oublié", "07-garage-bateau": "Bateau : l’entretien\naux heures moteur"],
+    "en": ["06-garage-scooter": "Scooter or motorcycle,\nnothing gets missed", "07-garage-bateau": "Boats: service\nby engine hours"],
+]
+let pages: [(String, [(String, [String: String])])] = [
+    ("occasion", [("04-achat-occasion", [:]),
+                  ("01-garage", ["fr": "Acheté ? Suivez-le\ndans votre carnet", "en": "Bought it? Track it\nin your logbook"]),
+                  ("02-scan", [:]), ("03-cout-usage", [:]), ("05-dossier-pdf", [:])]),
+    ("deux-roues-et-bateaux", [("06-garage-scooter", [:]), ("07-garage-bateau", [:]),
+                               ("01-garage", [:]), ("03-cout-usage", [:]), ("02-scan", [:])]),
+    ("revente", [("05-dossier-pdf", [:]),
+                 ("01-garage", ["fr": "Tout l’historique\nau même endroit", "en": "The full history\nin one place"]),
+                 ("02-scan", [:]), ("03-cout-usage", [:]), ("04-achat-occasion", [:])]),
+]
+for (page, captures) in pages {
+    for langue in ["fr", "en"] {
+        for (rang, (source, propres)) in captures.enumerated() {
+            let titre: String = propres[langue] ?? titresSupplementaires[langue]?[source]
+                ?? titres[langue]!.first { $0.0 == source }!.1
+            compose(langue: langue, source: source, titre: titre,
+                    sortie: "docs/app-store/pages-personnalisees/\(page)/\(langue)/\(rang + 1)-\(source.dropFirst(3)).jpg")
+        }
     }
 }
 

@@ -38,6 +38,10 @@ Apple annonce des captures **iPhone Duo** obligatoires à partir d’avril 2027 
 (écran externe 1398 × 2034, écran interne 2007 × 2853). La capture sur le simulateur « iPhone Duo » n’a pas abouti pendant cette session
 (l’app ne s’y est pas installée à temps) : l’affichage sur iPhone Duo **n’a donc pas été vérifié**. À refaire : `tools/captures.sh "iPhone Duo"`.
 
+## Pages produit personnalisées
+
+Trois jeux de visuels (achat d’occasion, deux-roues et bateaux, revente) et leurs textes promotionnels : voir `pages-personnalisees.md`.
+
 ## Bannière
 
 `docs/app-store/banniere/banniere-garago-{fr,en}.jpg` : bannière large 2688 × 1152 px (site, réseaux, e-mail). L’App Store n’a pas
