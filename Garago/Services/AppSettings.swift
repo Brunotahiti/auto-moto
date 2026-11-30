@@ -13,6 +13,8 @@ final class AppSettings {
     /// Véhicule actif choisi pour l'accès gratuit.
     var freeActiveVehicleUID: UUID? { didSet { defaults.set(freeActiveVehicleUID?.uuidString, forKey: Keys.freeActive) } }
     var hasRequestedNotifications: Bool { didSet { defaults.set(hasRequestedNotifications, forKey: Keys.askedNotifications) } }
+    /// Unités de carburant (saisie et affichage). Les volumes restent stockés en litres.
+    var fuelUnits: FuelUnits { didSet { defaults.set(fuelUnits.rawValue, forKey: Keys.fuelUnits) } }
     /// La vidéo d'introduction n'est montrée qu'au premier lancement.
     var hasSeenIntro: Bool { didSet { defaults.set(hasSeenIntro, forKey: Keys.seenIntro) } }
 
@@ -22,6 +24,7 @@ final class AppSettings {
         static let freeActive = "reglages.vehiculeActifGratuit"
         static let askedNotifications = "reglages.notificationsDemandees"
         static let seenIntro = "reglages.introVue"
+        static let fuelUnits = "reglages.unitesCarburant"
     }
 
     init(defaults: UserDefaults = .standard) {
@@ -31,6 +34,8 @@ final class AppSettings {
         self.freeActiveVehicleUID = defaults.string(forKey: Keys.freeActive).flatMap(UUID.init(uuidString:))
         self.hasRequestedNotifications = defaults.bool(forKey: Keys.askedNotifications)
         self.hasSeenIntro = defaults.bool(forKey: Keys.seenIntro)
+        self.fuelUnits = defaults.string(forKey: Keys.fuelUnits).flatMap(FuelUnits.init(rawValue:))
+            ?? FuelUnits.suggested(regionCode: Locale.current.region?.identifier)
     }
 
     /// Devise proposée au premier lancement, d'après la région de l'appareil.

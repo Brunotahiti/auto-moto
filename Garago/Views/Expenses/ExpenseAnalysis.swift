@@ -73,6 +73,7 @@ enum AnalysisPeriod: String, CaseIterable, Identifiable {
 /// Analyse Pro : totaux, dépenses par mois, par poste, par véhicule, consommation et coût d'usage.
 struct ExpenseAnalysis: View {
     @Environment(AppEnvironment.self) private var environment
+    @Environment(AppSettings.self) private var settings
     let vehicle: Vehicle
     let vehicles: [Vehicle]
     let allVehicles: Bool
@@ -321,14 +322,21 @@ struct ExpenseAnalysis: View {
                 EmptyView().id("usage")
                 switch Consumption.fuel(logbook.fuelFills(vehicleUID: vehicle.uid, kind: meterKind)) {
                 case .success(let result):
+                    let fuelUnits: FuelUnits = settings.fuelUnits
+                    let volume: String = Fmt.volume(liters: result.totalQuantity, units: fuelUnits)
                     if meterKind == .distance {
-                        // Litres aux 100 km, ou aux 100 miles si le véhicule est suivi en miles.
-                        let per100: Double = unit == .kilometers ? result.per100 : result.per100 * DistanceUnit.kilometersPerMile
-                        metric("\(Fmt.number(per100, decimals: 1)) L/100 \(Fmt.unitLabel(unit))",
-                               detail: String(localized: "Entre pleins complets, sur \(Fmt.distance(km: result.totalSpan, unit: unit)) et \(Fmt.liters(result.totalQuantity))."))
+                        let detail = String(localized: "Entre pleins complets, sur \(Fmt.distance(km: result.totalSpan, unit: unit)) et \(volume).")
+                        if let mpg = fuelUnits.milesPerGallon(kilometers: result.totalSpan, liters: result.totalQuantity) {
+                            // Miles par gallon (américain ou impérial selon le réglage).
+                            metric("\(Fmt.number(mpg, decimals: 1)) \(Fmt.mpgLabel(fuelUnits))", detail: detail)
+                        } else {
+                            // Litres aux 100 km, ou aux 100 miles si le véhicule est suivi en miles.
+                            let per100: Double = unit == .kilometers ? result.per100 : result.per100 * DistanceUnit.kilometersPerMile
+                            metric("\(Fmt.number(per100, decimals: 1)) L/100 \(Fmt.unitLabel(unit))", detail: detail)
+                        }
                     } else {
-                        metric("\(Fmt.number(result.perUnit, decimals: 1)) L/h",
-                               detail: String(localized: "Entre pleins complets, sur \(Fmt.hours(result.totalSpan)) et \(Fmt.liters(result.totalQuantity))."))
+                        metric("\(Fmt.number(fuelUnits.volumeFromLiters(result.perUnit), decimals: 1)) \(Fmt.volumeLabel(fuelUnits))/h",
+                               detail: String(localized: "Entre pleins complets, sur \(Fmt.hours(result.totalSpan)) et \(volume)."))
                     }
                 case .failure(.needTwoComparable):
                     missing(String(localized: "Il manque deux pleins complets avec un relevé de compteur pour calculer la consommation."))

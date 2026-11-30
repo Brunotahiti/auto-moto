@@ -48,6 +48,39 @@ final class MoneyAndUnitsTests: XCTestCase {
         XCTAssertEqual(totals.sorted.map(\.currency), ["EUR", "USD", "XPF"])
     }
 
+    func testGallonsEtMilesParGallon() {
+        // 10 gallons américains saisis, stockés en litres, relus à l'identique.
+        let litres: Double = FuelUnits.us.volumeToLiters(10)
+        XCTAssertEqual(litres, 37.85411784, accuracy: 1e-9)
+        XCTAssertEqual(FuelUnits.us.volumeFromLiters(litres), 10, accuracy: 1e-12)
+        // En métrique et au Royaume-Uni, le volume reste en litres.
+        XCTAssertEqual(FuelUnits.metric.volumeToLiters(42.5), 42.5)
+        XCTAssertEqual(FuelUnits.uk.volumeFromLiters(42.5), 42.5)
+        XCTAssertFalse(FuelUnits.uk.showsGallons)
+
+        // 300 miles avec 10 gallons américains : 30 mpg.
+        let km: Double = DistanceUnit.miles.toKilometers(300)
+        XCTAssertEqual(FuelUnits.us.milesPerGallon(kilometers: km, liters: litres)!, 30, accuracy: 1e-9)
+        // Le même trajet vaut plus en gallons impériaux (gallon plus grand).
+        XCTAssertEqual(FuelUnits.uk.milesPerGallon(kilometers: km, liters: litres)!, 30 * 4.54609 / 3.785411784, accuracy: 1e-9)
+        // Repère connu : 5 L/100 km ≈ 47,04 mpg US ≈ 56,50 mpg UK.
+        XCTAssertEqual(FuelUnits.us.milesPerGallon(kilometers: 100, liters: 5)!, 47.04, accuracy: 0.01)
+        XCTAssertEqual(FuelUnits.uk.milesPerGallon(kilometers: 100, liters: 5)!, 56.50, accuracy: 0.01)
+
+        // Pas de valeur inventée : métrique, volume nul ou distance nulle.
+        XCTAssertNil(FuelUnits.metric.milesPerGallon(kilometers: 100, liters: 5))
+        XCTAssertNil(FuelUnits.us.milesPerGallon(kilometers: 100, liters: 0))
+        XCTAssertNil(FuelUnits.us.milesPerGallon(kilometers: 0, liters: 5))
+    }
+
+    func testUnitesDeCarburantSelonLaRegion() {
+        XCTAssertEqual(FuelUnits.suggested(regionCode: "US"), .us)
+        XCTAssertEqual(FuelUnits.suggested(regionCode: "GB"), .uk)
+        XCTAssertEqual(FuelUnits.suggested(regionCode: "PF"), .metric)
+        XCTAssertEqual(FuelUnits.suggested(regionCode: "FR"), .metric)
+        XCTAssertEqual(FuelUnits.suggested(regionCode: nil), .metric)
+    }
+
     func testChangementDUniteSansPerte() {
         // Un véhicule suivi en miles : la valeur stockée (km) ne change jamais.
         let storedKm: Double = DistanceUnit.miles.toKilometers(12_000)

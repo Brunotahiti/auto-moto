@@ -77,6 +77,11 @@ struct SettingsView: View {
                     Picker(String(localized: "Devise par défaut"), selection: $settings.defaultCurrency) {
                         ForEach(currencyOptions, id: \.self) { Text(currencyLabel($0)).tag($0) }
                     }
+                    Picker(String(localized: "Carburant"), selection: $settings.fuelUnits) {
+                        Text("Litres · L/100 km").tag(FuelUnits.metric)
+                        Text("Gallons US · mpg").tag(FuelUnits.us)
+                        Text("Litres · mpg (Royaume-Uni)").tag(FuelUnits.uk)
+                    }
                     if !pro.isPro, vehicles.count > 1 {
                         Picker(String(localized: "Véhicule actif"), selection: Binding(
                             get: { environment.activeVehicleUIDs(vehicles).first ?? vehicles[0].uid },

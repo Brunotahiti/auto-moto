@@ -46,6 +46,7 @@ struct ExpensesView: View {
 
     @Environment(AppEnvironment.self) private var environment
     @Environment(ProStore.self) private var pro
+    @Environment(AppSettings.self) private var settings
     @Query(sort: \Vehicle.createdAt) private var vehicles: [Vehicle]
     @Query private var services: [ServiceRecord]
     @Query private var fuels: [Fuel]
@@ -188,7 +189,7 @@ struct ExpensesView: View {
         list += fuels.filter { keep($0.vehicleUID) }.map {
             LedgerItem(id: $0.uid, vehicleUID: $0.vehicleUID, date: $0.date,
                        title: $0.isFull ? String(localized: "Plein complet") : String(localized: "Plein partiel"),
-                       subtitle: Fmt.liters($0.liters), symbol: "fuelpump.fill", money: $0.money, source: .fuel($0))
+                       subtitle: Fmt.volume(liters: $0.liters, units: settings.fuelUnits), symbol: "fuelpump.fill", money: $0.money, source: .fuel($0))
         }
         list += charges.filter { keep($0.vehicleUID) }.map {
             LedgerItem(id: $0.uid, vehicleUID: $0.vehicleUID, date: $0.date, title: String(localized: "Recharge"),

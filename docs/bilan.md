@@ -114,7 +114,7 @@ Corrections faites à cette occasion : champs sans libellé une fois remplis, pi
 
 ## Limites connues
 
-- Volumes en litres uniquement : pas de gallons ni de mpg (un véhicule en miles affiche des L/100 mi).
+- Carburant : réglage « Litres · L/100 km », « Gallons US · mpg » ou « Litres · mpg (Royaume-Uni) », proposé selon la région de l’iPhone. Les volumes restent stockés en litres ; l’export CSV reste en litres.
 - La lecture de factures dépend de la qualité du document ; une facture manuscrite ou froissée donnera peu de champs. Tout champ douteux est marqué « À vérifier ».
 - Un « $ » seul ne détermine pas la devise : le champ reste à choisir.
 - Le prix cible en francs pacifiques dépend de ce qu’Apple propose : XPF n’est pas une devise App Store documentée (voir le guide).

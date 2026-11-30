@@ -3332,6 +3332,16 @@
         }
       }
     },
+    "Gallons US · mpg": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "US gallons · mpg"
+          }
+        }
+      }
+    },
     "Garage": {
       "localizations": {
         "en": {
@@ -4214,6 +4224,26 @@
           "stringUnit": {
             "state": "translated",
             "value": "Read the document’s dates"
+          }
+        }
+      }
+    },
+    "Litres · L/100 km": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liters · L/100 km"
+          }
+        }
+      }
+    },
+    "Litres · mpg (Royaume-Uni)": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liters · mpg (UK)"
           }
         }
       }

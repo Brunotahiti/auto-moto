@@ -18,6 +18,50 @@ public enum DistanceUnit: String, Codable, CaseIterable, Sendable {
     }
 }
 
+/// Unités de carburant, pour la saisie et l'affichage. Les volumes sont toujours stockés en litres.
+public enum FuelUnits: String, Codable, CaseIterable, Sendable {
+    /// Litres, consommation en L/100 km (ou L/100 mi).
+    case metric
+    /// Gallons américains, consommation en miles par gallon.
+    case us
+    /// Litres à la pompe, consommation en miles par gallon impérial (Royaume-Uni).
+    case uk
+
+    public static let litersPerUSGallon: Double = 3.785411784
+    public static let litersPerImperialGallon: Double = 4.54609
+
+    /// Les volumes se saisissent et s'affichent en gallons (sinon en litres).
+    public var showsGallons: Bool { self == .us }
+    /// La consommation s'exprime en miles par gallon (sinon en volume aux 100).
+    public var usesMilesPerGallon: Bool { self != .metric }
+
+    /// Convertit un volume stocké (litres) vers l'unité de saisie et d'affichage.
+    public func volumeFromLiters(_ liters: Double) -> Double {
+        showsGallons ? liters / Self.litersPerUSGallon : liters
+    }
+
+    /// Convertit un volume saisi vers la valeur stockée (litres).
+    public func volumeToLiters(_ value: Double) -> Double {
+        showsGallons ? value * Self.litersPerUSGallon : value
+    }
+
+    /// Miles par gallon (américain ou impérial selon le réglage). `nil` en métrique ou sans carburant.
+    public func milesPerGallon(kilometers: Double, liters: Double) -> Double? {
+        guard usesMilesPerGallon, liters > 0, kilometers > 0, kilometers.isFinite, liters.isFinite else { return nil }
+        let gallon: Double = self == .us ? Self.litersPerUSGallon : Self.litersPerImperialGallon
+        return (kilometers / DistanceUnit.kilometersPerMile) / (liters / gallon)
+    }
+
+    /// Unités proposées au premier lancement, d'après la région de l'appareil.
+    public static func suggested(regionCode: String?) -> FuelUnits {
+        switch regionCode {
+        case "US", "PR", "VI", "GU", "AS", "MP", "UM": return .us
+        case "GB", "IM", "JE", "GG": return .uk
+        default: return .metric
+        }
+    }
+}
+
 /// Type de compteur suivi par un relevé.
 public enum MeterKind: String, Codable, CaseIterable, Sendable {
     /// Distance, stockée en kilomètres.

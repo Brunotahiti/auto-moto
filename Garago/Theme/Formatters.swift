@@ -38,7 +38,15 @@ enum Fmt {
         unit == .kilometers ? "km" : "mi"
     }
 
-    static func liters(_ value: Double) -> String { "\(number(value, decimals: 2)) L" }
+    /// Volume de carburant stocké en litres, affiché en litres ou en gallons selon le réglage.
+    static func volume(liters: Double, units: FuelUnits) -> String {
+        "\(number(units.volumeFromLiters(liters), decimals: 2)) \(volumeLabel(units))"
+    }
+
+    static func volumeLabel(_ units: FuelUnits) -> String { units.showsGallons ? "gal" : "L" }
+
+    /// Libellé des miles par gallon : le gallon impérial est précisé pour ne pas être confondu avec l'américain.
+    static func mpgLabel(_ units: FuelUnits) -> String { units == .uk ? "mpg (UK)" : "mpg" }
     static func kWh(_ value: Double) -> String { "\(number(value, decimals: 1)) kWh" }
 
     static func day(_ date: Date) -> String {

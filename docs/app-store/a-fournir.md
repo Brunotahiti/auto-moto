@@ -4,7 +4,7 @@
 
 | Élément | Valeur provisoire | À faire |
 |---|---|---|
-| E-mail d’assistance | `support@manaprocess.com` | Confirmer ou remplacer. L’adresse doit exister et être relevée. |
+| E-mail d’assistance | `sav@manaprocess.com` | Confirmé par Bruno le 29/11/2026. |
 | URL de la politique de confidentialité | `https://manaprocess.com/garago/confidentialite` | Publier `confidentialite.md` à cette adresse (FR et EN). **Obligatoire** pour toute app. |
 | URL d’assistance | `https://manaprocess.com/garago/assistance` | Publier une page avec de vraies coordonnées. **Obligatoire.** |
 | URL marketing | — | Facultative. |

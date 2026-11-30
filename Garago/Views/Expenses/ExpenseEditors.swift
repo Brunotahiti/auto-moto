@@ -115,6 +115,7 @@ struct FuelEditor: View {
 
     @State private var date: Date
     @State private var liters: String
+    @State private var initialVolume = ""
     @State private var isFull: Bool
     @State private var amount: String
     @State private var currency: String
@@ -131,7 +132,8 @@ struct FuelEditor: View {
         self.vehicle = vehicle
         self.fuel = fuel
         _date = State(initialValue: fuel?.date ?? Date())
-        _liters = State(initialValue: NumberInput.text(fuel?.liters, decimals: 2))
+        // Rempli à l'ouverture, dans l'unité du réglage (litres ou gallons).
+        _liters = State(initialValue: "")
         _isFull = State(initialValue: fuel?.isFull ?? true)
         let code: String = fuel?.currency ?? ""
         _currency = State(initialValue: code)
@@ -141,7 +143,12 @@ struct FuelEditor: View {
     }
 
     private var effectiveCurrency: String { currency.isEmpty ? settings.defaultCurrency : currency }
-    private var parsedLiters: Double? { NumberInput.double(liters) }
+    /// Volume saisi (litres ou gallons selon le réglage), converti en litres pour l'enregistrement.
+    /// Un volume laissé tel quel garde sa valeur enregistrée : l'afficher en gallons ne doit pas l'arrondir.
+    private var parsedLiters: Double? {
+        if let fuel, liters == initialVolume { return fuel.liters }
+        return NumberInput.double(liters).map(settings.fuelUnits.volumeToLiters)
+    }
 
     var body: some View {
         NavigationStack {
@@ -150,7 +157,7 @@ struct FuelEditor: View {
                     DatePicker(String(localized: "Date"), selection: $date, in: ...Date(), displayedComponents: .date)
                     HStack {
                         TextField(String(localized: "Volume"), text: $liters).keyboardType(.decimalPad).numeric()
-                        Text("L").foregroundStyle(Theme.textSecondary)
+                        Text(Fmt.volumeLabel(settings.fuelUnits)).foregroundStyle(Theme.textSecondary)
                     }
                     Toggle(String(localized: "Plein complet"), isOn: $isFull)
                 } footer: {
@@ -213,6 +220,9 @@ struct FuelEditor: View {
     private func load() {
         guard !loaded, let fuel, let logbook = environment.logbook else { return }
         loaded = true
+        let units: FuelUnits = settings.fuelUnits
+        initialVolume = NumberInput.text(units.volumeFromLiters(fuel.liters), decimals: units.showsGallons ? 3 : 2)
+        liters = initialVolume
         kmText = MeterField.text(logbook.linkedReading(sourceUID: fuel.uid, kind: .distance)?.value, kind: .distance, unit: vehicle.distanceUnit)
         hoursText = MeterField.text(logbook.linkedReading(sourceUID: fuel.uid, kind: .hours)?.value, kind: .hours, unit: vehicle.distanceUnit)
         attachments = AttachmentDraft(existing: logbook.attachments(owner: .fuel, ownerUID: fuel.uid))

@@ -16,7 +16,8 @@ Tout est local : pas de compte, pas de serveur, pas de SDK tiers, aucune requêt
 ## Règles du produit
 
 - Argent : entiers en unités mineures + code ISO ; `nil` = non renseigné, jamais zéro ; totaux par devise, aucune conversion.
-- Distances stockées en km, heures en heures ; l’unité d’affichage ne modifie jamais les données.
+- Distances stockées en km, heures en heures, carburant en litres ; l’unité d’affichage ne modifie jamais les données
+  (gallons et mpg : `FuelUnits` dans le cœur, réglage `AppSettings.fuelUnits`).
 - Pas de score de « santé », pas de périodicité inventée, pas d’écran d’achat au démarrage.
 - Ne jamais journaliser factures, documents, VIN ou immatriculations.
 - Ne jamais faire perdre de données : schéma SwiftData versionné (`CarnetSchemaV1`), migrations additives via `CarnetMigrationPlan`,
