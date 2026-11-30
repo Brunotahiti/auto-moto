@@ -50,6 +50,11 @@ Tout est local : pas de compte, pas de serveur, pas de SDK tiers, aucune requêt
   `DOSSIER=docs/app-store/captures-brutes/iPhone-18-Pro-Max tools/captures.sh "Garago-Captures"`, puis **regarder chaque capture**
   (un écran pris en pleine transition sort vide ou grisé).
 
+## Site web
+
+`docs/index.html`, `privacy.html`, `support.html`, `style.css` : site public, servi par nginx sur le VPS (`/opt/garago-site`,
+conteneur `garago-site`, `https://garago.manaprocess.cloud`). Publication : `deploy/publier-site.sh` (accord de Bruno avant toute écriture en prod).
+
 ## Identifiants provisoires
 
 Voir le tableau du `README.md` et `docs/app-store/a-fournir.md`. Ils deviennent définitifs à la première soumission.

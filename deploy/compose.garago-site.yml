@@ -1,0 +1,29 @@
+# Site web de Garago (accueil, assistance, confidentialité) servi par nginx derrière Traefik.
+# Sur le VPS : ce fichier est /opt/garago-site/compose.yml, les pages sont dans /opt/garago-site/site/.
+name: garago-site
+services:
+  garago-site:
+    image: nginx:alpine
+    container_name: garago-site
+    restart: unless-stopped
+    environment:
+      TZ: Pacific/Tahiti
+    volumes:
+      - /opt/garago-site/site:/usr/share/nginx/html:ro
+    networks:
+      - traefik
+    logging:
+      options:
+        max-size: 10m
+        max-file: "3"
+    labels:
+      traefik.enable: "true"
+      traefik.docker.network: traefik
+      traefik.http.routers.garago-site.rule: Host(`garago.manaprocess.cloud`)
+      traefik.http.routers.garago-site.entrypoints: websecure
+      traefik.http.routers.garago-site.tls: "true"
+      traefik.http.routers.garago-site.tls.certresolver: letsencrypt
+      traefik.http.services.garago-site.loadbalancer.server.port: "80"
+networks:
+  traefik:
+    external: true
