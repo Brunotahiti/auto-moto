@@ -1,5 +1,5 @@
 #!/bin/bash
-# Publie le site de Garago (docs/*.html et style.css) sur le VPS, à l'adresse https://garago.manaprocess.cloud
+# Publie le site de Garago (docs/*.html et style.css) sur le VPS, à l'adresse https://manaprocess.com/garago/
 # Seules les pages du site partent : le reste de docs/ (fiches App Store, captures) reste dans le dépôt.
 # Usage : deploy/publier-site.sh
 set -euo pipefail

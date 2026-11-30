@@ -1,4 +1,4 @@
-# Site web de Garago (accueil, assistance, confidentialité) servi par nginx derrière Traefik.
+# Site web de Garago (accueil, assistance, confidentialité) servi par nginx derrière Traefik, sous https://manaprocess.com/garago/
 # Sur le VPS : ce fichier est /opt/garago-site/compose.yml, les pages sont dans /opt/garago-site/site/.
 name: garago-site
 services:
@@ -19,10 +19,21 @@ services:
     labels:
       traefik.enable: "true"
       traefik.docker.network: traefik
-      traefik.http.routers.garago-site.rule: Host(`garago.manaprocess.cloud`)
+      # Servi sous https://manaprocess.com/garago/ : cette règle, plus précise que celle du site vitrine, passe avant elle.
+      # Le certificat de manaprocess.com est celui que le site vitrine obtient déjà.
+      traefik.http.routers.garago-site.rule: (Host(`manaprocess.com`) || Host(`www.manaprocess.com`)) && (Path(`/garago`) || PathPrefix(`/garago/`))
       traefik.http.routers.garago-site.entrypoints: websecure
       traefik.http.routers.garago-site.tls: "true"
-      traefik.http.routers.garago-site.tls.certresolver: letsencrypt
+      traefik.http.routers.garago-site.middlewares: garago-www,garago-barre,garago-prefixe
+      # www.manaprocess.com → manaprocess.com
+      traefik.http.middlewares.garago-www.redirectregex.regex: ^https?://www\.manaprocess\.com/(.*)
+      traefik.http.middlewares.garago-www.redirectregex.replacement: https://manaprocess.com/$${1}
+      traefik.http.middlewares.garago-www.redirectregex.permanent: "true"
+      # /garago → /garago/ pour que les liens relatifs des pages fonctionnent
+      traefik.http.middlewares.garago-barre.redirectregex.regex: ^(https?://[^/]+/garago)$$
+      traefik.http.middlewares.garago-barre.redirectregex.replacement: $${1}/
+      traefik.http.middlewares.garago-barre.redirectregex.permanent: "true"
+      traefik.http.middlewares.garago-prefixe.stripprefix.prefixes: /garago
       traefik.http.services.garago-site.loadbalancer.server.port: "80"
 networks:
   traefik:

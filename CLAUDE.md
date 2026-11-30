@@ -53,7 +53,7 @@ Tout est local : pas de compte, pas de serveur, pas de SDK tiers, aucune requêt
 ## Site web
 
 `docs/index.html`, `privacy.html`, `support.html`, `style.css` : site public, servi par nginx sur le VPS (`/opt/garago-site`,
-conteneur `garago-site`, `https://garago.manaprocess.cloud`). Publication : `deploy/publier-site.sh` (accord de Bruno avant toute écriture en prod).
+conteneur `garago-site`, `https://manaprocess.com/garago/`, par une règle Traefik plus précise que celle du site vitrine). Publication : `deploy/publier-site.sh` (accord de Bruno avant toute écriture en prod).
 
 ## Identifiants provisoires
 

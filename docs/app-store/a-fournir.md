@@ -5,12 +5,10 @@
 | Élément | Valeur provisoire | À faire |
 |---|---|---|
 | E-mail d’assistance | `sav@manaprocess.com` | Confirmé par Bruno le 29/11/2026. |
-| URL de la politique de confidentialité | `https://garago.manaprocess.cloud/privacy.html` | Page en place sur le VPS depuis le 30/11/2026. **Reste à créer l’enregistrement DNS `garago` dans Cloudflare** (voir ci-dessous). En français seulement. |
-| URL d’assistance | `https://garago.manaprocess.cloud/support.html` | Idem. |
-| URL marketing | `https://garago.manaprocess.cloud/` | Facultative. |
+| URL de la politique de confidentialité | `https://manaprocess.com/garago/privacy.html` | En ligne et vérifiée le 30/11/2026. En français seulement. |
+| URL d’assistance | `https://manaprocess.com/garago/support.html` | En ligne et vérifiée le 30/11/2026. |
+| URL marketing | `https://manaprocess.com/garago/` | Facultative. |
 
-**DNS à créer (Cloudflare, zone `manaprocess.cloud`)** : enregistrement `A`, nom `garago`, valeur `187.127.105.242`, proxy activé
-comme pour les autres sous-domaines. Tant qu’il manque, les trois adresses ne s’ouvrent pas depuis Internet.
 Pour republier le site après une modification de `docs/*.html` : `deploy/publier-site.sh`.
 
 ## App Store Connect
