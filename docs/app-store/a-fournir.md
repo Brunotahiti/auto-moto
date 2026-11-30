@@ -5,11 +5,14 @@
 | Élément | Valeur provisoire | À faire |
 |---|---|---|
 | E-mail d’assistance | `sav@manaprocess.com` | Confirmé par Bruno le 29/11/2026. |
-| URL de la politique de confidentialité | `https://manaprocess.com/garago/privacy.html` | En ligne et vérifiée le 30/11/2026. En français seulement. |
-| URL d’assistance | `https://manaprocess.com/garago/support.html` | En ligne et vérifiée le 30/11/2026. |
+| URL de la politique de confidentialité | `https://manaprocess.com/garago/privacy.html` | En ligne et vérifiée le 30/11/2026. Version anglaise : `https://manaprocess.com/garago/en/privacy.html`. |
+| URL d’assistance | `https://manaprocess.com/garago/support.html` | En ligne et vérifiée le 30/11/2026. Version anglaise : `https://manaprocess.com/garago/en/support.html`. |
 | URL marketing | `https://manaprocess.com/garago/` | Facultative. |
 
-Pour republier le site après une modification de `docs/*.html` : `deploy/publier-site.sh`.
+Le site est en français à la racine et en anglais sous `en/` ; l’app ouvre la version qui correspond à sa langue.
+Dans App Store Connect, saisis l’URL anglaise dans la fiche anglaise.
+
+Pour republier le site après une modification de `docs/*.html` ou `docs/en/*.html` : `deploy/publier-site.sh`.
 
 ## App Store Connect
 

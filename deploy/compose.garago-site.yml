@@ -30,7 +30,7 @@ services:
       traefik.http.middlewares.garago-www.redirectregex.replacement: https://manaprocess.com/$${1}
       traefik.http.middlewares.garago-www.redirectregex.permanent: "true"
       # /garago → /garago/ pour que les liens relatifs des pages fonctionnent
-      traefik.http.middlewares.garago-barre.redirectregex.regex: ^(https?://[^/]+/garago)$$
+      traefik.http.middlewares.garago-barre.redirectregex.regex: ^(https?://[^/]+/garago(/en)?)$$
       traefik.http.middlewares.garago-barre.redirectregex.replacement: $${1}/
       traefik.http.middlewares.garago-barre.redirectregex.permanent: "true"
       traefik.http.middlewares.garago-prefixe.stripprefix.prefixes: /garago
