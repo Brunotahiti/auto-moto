@@ -50,8 +50,9 @@ https://developer.apple.com/help/app-store-connect/manage-in-app-purchases/set-a
 - À l’écran des prix comparables, tu peux fixer un prix personnalisé pour un pays ; Apple ne l’ajuste plus ensuite.
 - **Franc pacifique** : la Polynésie française et la Nouvelle-Calédonie n’apparaissent pas dans les listes de vitrines consultées,
   et XPF ne figure pas parmi les devises des rapports financiers. Apple ne documente pas à quelle vitrine un client polynésien est rattaché.
-- Conséquence pratique : la cible « environ 1 990 F CFP » ne peut probablement pas être saisie telle quelle.
-  Avec la parité fixe (1 € = 119,33 F CFP), 1 990 F CFP ≈ 16,68 € : le palier le plus proche à vérifier est **16,99 €** (≈ 2 027 F CFP).
+- **Prix retenu par Bruno le 29/11/2026 : 14,99 €** (14,99 $ aux États-Unis), soit environ 1 790 F CFP à la parité fixe
+  (1 € = 119,33 F CFP). La cible d’origine, « environ 1 990 F CFP », ne pouvait probablement pas être saisie telle quelle.
+  Choisis le palier 14,99 € comme prix de base et laisse Apple calculer les autres pays.
   Prends la France comme pays de base, puis regarde dans *Pricing and Availability* ce qui est proposé pour la Polynésie française.
 - L’app affiche toujours le prix renvoyé par StoreKit (`Product.displayPrice`), jamais un prix écrit en dur.
 
